@@ -1,0 +1,80 @@
+:root{color-scheme:dark;--bg:#10130f;--panel:#191e18;--line:#30392e;--text:#f1f4eb;--muted:#a5afa0;--lime:#b5fa68;--radius:16px;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--lime);outline-offset:5px;border-radius:4px}
+.symbols{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
+.wrap{width:min(1320px,calc(100% - 80px));margin-inline:auto}
+.topbar{border-bottom:1px solid var(--line);background:#131711}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-size:27px;font-weight:850;letter-spacing:-1.8px;line-height:1}
+.brand-dot{color:var(--lime);margin-left:-10px}
+nav,.nav-link,.primary,.outline,footer div{display:flex;align-items:center}
+nav{gap:28px;color:var(--muted);font-size:14px;font-weight:600}
+nav a:hover,footer a:hover{color:var(--lime)}
+.nav-link{gap:8px;border:1px solid #3d4839;border-radius:8px;padding:10px 14px;color:var(--text)}
+.hero{position:relative;isolation:isolate;overflow:hidden;margin-top:24px;min-height:clamp(330px,29vw,425px);border:1px solid #36432d;border-radius:20px;background:#080b07;display:flex;align-items:center}
+.hero-art{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(90deg,rgba(7,10,6,.96) 0%,rgba(7,10,6,.82) 24%,rgba(7,10,6,.18) 47%,transparent 64%),url('assets/bazset-banner.png');background-size:cover;background-position:center center}
+.hero-content{padding:36px 0 36px clamp(26px,4vw,64px);width:min(490px,43%)}
+.eyebrow,.tag,.count,.hero-index{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.13em;line-height:1.4}
+.eyebrow{margin:0 0 13px;color:var(--lime);display:flex;align-items:center;gap:9px}
+.light{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px #8be934}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(40px,4.9vw,76px);line-height:.99;letter-spacing:-.065em;font-weight:800}
+h1 span{color:var(--lime)}
+.hero-copy{color:#c4cebe;font-size:clamp(15px,1.4vw,19px);line-height:1.5;margin:17px 0 22px;max-width:350px}
+.primary,.outline{display:inline-flex;justify-content:center;gap:15px;border-radius:9px;font-size:14px;font-weight:750;padding:13px 17px}
+.primary{background:var(--lime);color:#18210e}
+.primary:hover{background:#d0ff98}
+.hero-index{position:absolute;right:20px;bottom:16px;color:#9aac91;font-size:10px}
+.projects{padding-top:42px}
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:19px}
+.muted{color:#a4b29b;margin-bottom:6px}
+h2{font-size:clamp(27px,3vw,43px);line-height:1.12;letter-spacing:-.05em}
+.count{color:#82917c;font-size:10px;white-space:nowrap;padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.card{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel);display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.card:hover{border-color:#71885e;transform:translateY(-3px)}
+.illustration{height:clamp(125px,13vw,185px);position:relative;display:grid;place-items:center;overflow:hidden;background-color:#202a1d;background-image:linear-gradient(#88aa6610 1px,transparent 1px),linear-gradient(90deg,#88aa6610 1px,transparent 1px),radial-gradient(ellipse at 50% 85%,#425833 0%,transparent 66%);background-size:19px 19px,19px 19px,100% 100%;border-bottom:1px solid var(--line)}
+.illustration svg{width:90%;height:95%;filter:drop-shadow(0 9px 7px #0b100a80)}
+.illustration span{position:absolute;left:13px;top:11px;font:700 10px var(--mono);letter-spacing:.1em;color:#99a98e}
+.card-body{padding:19px;display:flex;flex-direction:column;flex:1;align-items:start}
+.tag{color:#a4c68b;font-size:9px;letter-spacing:.1em;margin-bottom:8px}
+h3{font-size:clamp(20px,2vw,29px);line-height:1.15;letter-spacing:-.045em}
+.card-body>p:not(.tag),.about p:not(.eyebrow){color:var(--muted);font-size:14px;line-height:1.55}
+.card-body>p:not(.tag){margin:9px 0 19px}
+.card-body a{margin-top:auto;color:var(--lime);font-size:13px;font-weight:700;display:inline-flex;gap:9px;align-items:center}
+.card-body a:hover{text-decoration:underline;text-underline-offset:4px}
+.about{margin-top:36px;border:1px solid var(--line);border-radius:var(--radius);padding:25px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;background:linear-gradient(110deg,#1d261a,#171c16)}
+.about h2{font-size:clamp(23px,2.4vw,34px);margin-bottom:6px}
+.outline{border:1px solid #657b55;white-space:nowrap;color:var(--lime)}
+.outline:hover{background:#293522}
+footer{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:32px;border-top:1px solid var(--line);padding:22px 0 28px;color:#91a08b;font-size:13px}
+footer>span{font-weight:800;letter-spacing:.08em;color:#b9c6b0}
+footer div{gap:20px;flex-wrap:wrap}
+@media(max-width:950px){.wrap{width:calc(100% - 48px)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.illustration{height:155px}.hero-content{width:48%}}
+@media(max-width:600px){.wrap{width:calc(100% - 28px)}.nav{height:62px}.brand{font-size:22px;gap:7px}.brand img{width:28px;height:28px}.brand-dot{margin-left:-7px}nav{gap:12px;font-size:12px}nav a:nth-child(2){display:none}.nav-link{padding:8px}.hero{margin-top:14px;min-height:435px;align-items:end;border-radius:15px}.hero-art{background-image:linear-gradient(0deg,#080b07 0%,#080b07 27%,rgba(8,11,7,.8) 43%,transparent 69%),url('assets/bazset-banner.png');background-size:auto 100%,auto 200px;background-repeat:no-repeat;background-position:center,58% top}.hero-content{width:100%;padding:150px 22px 25px}.hero-index{display:none}h1{font-size:43px}.hero-copy{margin:12px 0 16px}.projects{padding-top:28px}.grid{gap:10px}.illustration{height:105px}.card-body{padding:13px}.tag{font-size:8px;letter-spacing:.05em}h3{font-size:20px}.card-body>p:not(.tag){font-size:13px;margin:7px 0 14px}.card-body a{font-size:12px}.count{display:none}.about{margin-top:24px;align-items:start;flex-direction:column;padding:20px}footer{align-items:start;flex-direction:column}footer div{gap:15px}}
+@media(max-width:360px){.grid{grid-template-columns:1fr}.illustration{height:135px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* Reference layout and gold BAZSET branding */
+.wrap{width:min(1156px,calc(100% - 48px))}
+.nav{height:64px}
+.brand{gap:8px;color:#efc575;font-family:var(--mono);font-weight:900;font-size:24px;letter-spacing:-1.6px;text-shadow:0 0 12px #c987344d}
+.brand img{width:42px;height:42px;object-fit:cover;mix-blend-mode:screen}
+.hero{margin-top:20px;min-height:410px;border-radius:14px}
+.hero-content{padding:30px 0 30px 56px;width:43%}
+h1{font-size:clamp(48px,5.5vw,72px);line-height:.94;letter-spacing:-.065em}
+.hero-copy{max-width:300px;font-size:16px;margin:16px 0 20px}
+.hero-art{background-position:center center}
+.projects{padding-top:38px}
+.illustration{height:155px}
+.about{padding:0;overflow:hidden;gap:0;align-items:stretch}
+.about-copy{padding:28px;flex:1;align-self:center}
+.about-copy .outline{margin-top:18px}
+.workbench{width:43%;height:230px;object-fit:cover;display:block}
+@media(max-width:800px){.hero-content{padding-left:30px;width:50%}.hero{min-height:360px}.illustration{height:145px}}
+@media(max-width:600px){.wrap{width:calc(100% - 28px)}.nav{height:60px}.brand{font-size:20px}.brand img{width:34px;height:34px}.hero{min-height:420px;margin-top:14px}.hero-content{width:100%;padding:150px 22px 25px}h1{font-size:43px}.illustration{height:105px}.about{flex-direction:column}.workbench{width:100%;height:auto}.hero-art{background-position:center,58% top}}
+.illustration{height:auto;aspect-ratio:245/139;display:block;background:#202a1d}
+.illustration img{display:block;width:100%;height:100%;object-fit:fill}
