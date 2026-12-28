@@ -1,0 +1,37 @@
+{
+  "Rainbow Islands (World, rev 2, set 1)": {
+    "file": "assets/workshop-marquees/searched-rbisland.webp",
+    "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2016-thumbnail-sources/master/marquees/rbisland.png",
+    "note": "Libretro MAME marquee, visually checked"
+  },
+  "SCI (World)": {
+    "file": "assets/workshop-marquees/searched-sci.webp",
+    "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2016-thumbnail-sources/master/marquees/sci.png",
+    "note": "Libretro MAME marquee, visually checked"
+  },
+  "TX-1": {
+    "file": "assets/workshop-marquees/searched-tx1.webp",
+    "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2016-thumbnail-sources/master/marquees/tx1.png",
+    "note": "Libretro MAME marquee, visually checked"
+  },
+  "Volfied (World, rev 1)": {
+    "file": "assets/workshop-marquees/searched-volfied.webp",
+    "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2016-thumbnail-sources/master/marquees/volfied.png",
+    "note": "Libretro MAME marquee, visually checked"
+  },
+  "Rainbow Islands - Extra Version": {
+    "file": "assets/workshop-marquees/searched-rbisland.webp",
+    "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2016-thumbnail-sources/master/marquees/rbisland.png",
+    "note": "Shared Rainbow Islands base-game marquee"
+  },
+  "Birdie Try (Japan, revision 2, revision 1 MCU)": {
+    "file": "assets/workshop-marquees/searched-birdtry.webp",
+    "source": "https://images.launchbox-app.com/562dcdbb-4a51-449b-9d17-34e1b4cbfec7.png",
+    "note": "LaunchBox game marquee, visually checked"
+  },
+  "Galmedes (Japan)": {
+    "file": "assets/workshop-marquees/searched-galmedes.webp",
+    "source": "https://images.launchbox-app.com/d0ffbf41-91ec-489b-940d-0b524f654a78.jpg",
+    "note": "LaunchBox game marquee, visually checked"
+  }
+}

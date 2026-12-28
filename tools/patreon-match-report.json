@@ -1,0 +1,358 @@
+{
+  "counts": {
+    "platform": 68,
+    "title_only": 25,
+    "beta": 0,
+    "unknown": 87
+  },
+  "unconfirmed": [
+    {
+      "platform": "pocket",
+      "name": "Solomon's Key"
+    },
+    {
+      "platform": "pocket",
+      "name": "Asuka Shoot ’em Up Collection"
+    },
+    {
+      "platform": "pocket",
+      "name": "Primal Rage II"
+    },
+    {
+      "platform": "mister",
+      "name": "1000 Miglia - Great 1000 Miles Rally"
+    },
+    {
+      "platform": "mister",
+      "name": "Cosmos (CVS)"
+    },
+    {
+      "platform": "mister",
+      "name": "Dark Warrior (CVS)"
+    },
+    {
+      "platform": "mister",
+      "name": "Dazzler (CVS)"
+    },
+    {
+      "platform": "mister",
+      "name": "Digger (CVS)"
+    },
+    {
+      "platform": "mister",
+      "name": "Gold Bug (CVS)"
+    },
+    {
+      "platform": "mister",
+      "name": "Heart Attack (CVS)"
+    },
+    {
+      "platform": "mister",
+      "name": "Hero (CVS)"
+    },
+    {
+      "platform": "mister",
+      "name": "Hunchback (CVS)"
+    },
+    {
+      "platform": "mister",
+      "name": "Hunchback Olympic (CVS)"
+    },
+    {
+      "platform": "mister",
+      "name": "Logger (CVS)"
+    },
+    {
+      "platform": "mister",
+      "name": "Radar Zone (CVS)"
+    },
+    {
+      "platform": "mister",
+      "name": "Raiders (CVS)"
+    },
+    {
+      "platform": "mister",
+      "name": "Space Fortress (CVS)"
+    },
+    {
+      "platform": "mister",
+      "name": "Superbike (CVS)"
+    },
+    {
+      "platform": "mister",
+      "name": "Video Eight Ball (CVS)"
+    },
+    {
+      "platform": "mister",
+      "name": "Wall Street (CVS)"
+    },
+    {
+      "platform": "mister",
+      "name": "Fantasia (940307 PCB)"
+    },
+    {
+      "platform": "mister",
+      "name": "Fantasia (940429 PCB, set 1)"
+    },
+    {
+      "platform": "mister",
+      "name": "Fantasia (940429 PCB, set 2)"
+    },
+    {
+      "platform": "mister",
+      "name": "Fantasia (940803 PCB)"
+    },
+    {
+      "platform": "mister",
+      "name": "Fantasia II (1998)"
+    },
+    {
+      "platform": "mister",
+      "name": "Fantasia II (Explicit)"
+    },
+    {
+      "platform": "mister",
+      "name": "Fantasia II (Less Explicit)"
+    },
+    {
+      "platform": "mister",
+      "name": "Fantasy '95"
+    },
+    {
+      "platform": "mister",
+      "name": "Gals Hustler (set 1)"
+    },
+    {
+      "platform": "mister",
+      "name": "Gals Hustler (set 2)"
+    },
+    {
+      "platform": "mister",
+      "name": "Gals Panic (Export, EXPRO-02 PCB)"
+    },
+    {
+      "platform": "mister",
+      "name": "Gals Panic (Japan, EXPRO-02 PCB)"
+    },
+    {
+      "platform": "mister",
+      "name": "Gals Panic (Korea, EXPRO-02 PCB)"
+    },
+    {
+      "platform": "mister",
+      "name": "Gals Panic (Taiwan, EXPRO-02 PCB)"
+    },
+    {
+      "platform": "mister",
+      "name": "Gals Panic (US, EXPRO-02 PCB)"
+    },
+    {
+      "platform": "mister",
+      "name": "Hot Night"
+    },
+    {
+      "platform": "mister",
+      "name": "Miss Mister World '96 (Nude)"
+    },
+    {
+      "platform": "mister",
+      "name": "Miss World '96 (Nude) (C-3000A PCB, set 1)"
+    },
+    {
+      "platform": "mister",
+      "name": "Miss World '96 (Nude) (C-3000A PCB, set 2)"
+    },
+    {
+      "platform": "mister",
+      "name": "Miss World '96 (Nude) (C-3000A PCB, set 3)"
+    },
+    {
+      "platform": "mister",
+      "name": "Miss World '96 (Nude) (C-3000B PCB)"
+    },
+    {
+      "platform": "mister",
+      "name": "Miss World 2002 (Daigom license)"
+    },
+    {
+      "platform": "mister",
+      "name": "Miss World 2002"
+    },
+    {
+      "platform": "mister",
+      "name": "New Fantasia (1994 copyright)"
+    },
+    {
+      "platform": "mister",
+      "name": "New Fantasia (1995 copyright)"
+    },
+    {
+      "platform": "mister",
+      "name": "Pocket Gals V.I.P (set 1)"
+    },
+    {
+      "platform": "mister",
+      "name": "Pocket Gals V.I.P (set 2)"
+    },
+    {
+      "platform": "mister",
+      "name": "Super Miss World"
+    },
+    {
+      "platform": "mister",
+      "name": "Super Model II"
+    },
+    {
+      "platform": "mister",
+      "name": "Super Model"
+    },
+    {
+      "platform": "mister",
+      "name": "WOW New Fantasia (Explicit)"
+    },
+    {
+      "platform": "mister",
+      "name": "WOW New Fantasia"
+    },
+    {
+      "platform": "mister",
+      "name": "Zip & Zap (Explicit)"
+    },
+    {
+      "platform": "mister",
+      "name": "Zip & Zap (Less Explicit)"
+    },
+    {
+      "platform": "mister",
+      "name": "Aqua Jack (World)"
+    },
+    {
+      "platform": "mister",
+      "name": "B.Rap Boys Special (World, newer)"
+    },
+    {
+      "platform": "mister",
+      "name": "Birdie Try (Japan, revision 2, revision 1 MCU)"
+    },
+    {
+      "platform": "mister",
+      "name": "Bomb Jack"
+    },
+    {
+      "platform": "mister",
+      "name": "Bonk's Adventure (World)"
+    },
+    {
+      "platform": "mister",
+      "name": "Cadash (World)"
+    },
+    {
+      "platform": "mister",
+      "name": "Choplifter (unprotected)"
+    },
+    {
+      "platform": "mister",
+      "name": "Commando"
+    },
+    {
+      "platform": "mister",
+      "name": "Continental Circus (World)"
+    },
+    {
+      "platform": "mister",
+      "name": "Donkey Kong 3"
+    },
+    {
+      "platform": "mister",
+      "name": "Donkey Kong Junior"
+    },
+    {
+      "platform": "mister",
+      "name": "Donkey Kong"
+    },
+    {
+      "platform": "mister",
+      "name": "Galmedes (Japan)"
+    },
+    {
+      "platform": "mister",
+      "name": "Gals Panic II - Quiz Version"
+    },
+    {
+      "platform": "mister",
+      "name": "Gals Panic II - Special Edition"
+    },
+    {
+      "platform": "mister",
+      "name": "Juezhan Tianhuang"
+    },
+    {
+      "platform": "mister",
+      "name": "Maze of Flott (Japan)"
+    },
+    {
+      "platform": "mister",
+      "name": "Meikyu Jima (Japan)"
+    },
+    {
+      "platform": "mister",
+      "name": "Mille Miglia 2"
+    },
+    {
+      "platform": "mister",
+      "name": "Night Striker (World)"
+    },
+    {
+      "platform": "mister",
+      "name": "Ordyne (Japan, English Version)"
+    },
+    {
+      "platform": "mister",
+      "name": "Power Wheels (Japan)"
+    },
+    {
+      "platform": "mister",
+      "name": "Pushman (American Sammy license)"
+    },
+    {
+      "platform": "mister",
+      "name": "Rainbow Islands - Extra Version"
+    },
+    {
+      "platform": "mister",
+      "name": "SCI (World)"
+    },
+    {
+      "platform": "mister",
+      "name": "Shogun Warriors (World)"
+    },
+    {
+      "platform": "mister",
+      "name": "Superman"
+    },
+    {
+      "platform": "mister",
+      "name": "Time Pilot '84"
+    },
+    {
+      "platform": "mister",
+      "name": "Turtle Ship (North America)"
+    },
+    {
+      "platform": "mister",
+      "name": "Twin Hawk (US)"
+    },
+    {
+      "platform": "mister",
+      "name": "U.N. Defense Force - Earth Joker (US-Japan, set 1)"
+    },
+    {
+      "platform": "mister",
+      "name": "UFO Senshi Yohko Chan (B13 EXPERIMENTAL)"
+    },
+    {
+      "platform": "mister",
+      "name": "Wonder Boy (World English, 315-5177)"
+    }
+  ]
+}

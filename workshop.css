@@ -1,0 +1,47 @@
+.workshop{padding-top:24px}
+[hidden]{display:none!important}
+.workshop-hero{min-height:300px;display:flex;align-items:center;padding:clamp(24px,5vw,60px);border:1px solid var(--line);border-radius:14px;background:linear-gradient(90deg,#090918 0%,#090918e8 35%,#09091855 75%),url('assets/bazset-workbench.png') center 40%/cover}
+.workshop-hero>div{max-width:590px}.workshop-hero h1{font-size:clamp(40px,6vw,76px)}
+.workshop-hero p:not(.eyebrow),.featured p:not(.eyebrow),.entry p:not(.tag),.follow p:not(.eyebrow),.workshop-teaser p:not(.eyebrow){color:var(--muted);line-height:1.6;margin:12px 0}
+.featured,.follow,.workshop-teaser{margin-top:28px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.featured{display:grid;grid-template-columns:32% 1fr;align-items:center}.featured img{width:100%;height:100%;object-fit:cover}.featured>div,.follow,.workshop-teaser{padding:24px}.featured .primary{margin-top:7px}
+.journal{padding-top:36px}.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.filters button{border:1px solid var(--line);border-radius:7px;padding:8px 13px;background:var(--card)}.filters button[aria-pressed=true]{color:#111126;background:var(--cyan);border-color:var(--cyan)}
+.entries{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.entry{padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--card);display:flex;flex-direction:column;align-items:start}.entry time{font-size:13px;color:var(--muted);margin-top:auto}.entry a{color:var(--cyan);font-weight:700;margin-top:10px}.follow,.workshop-teaser{display:flex;align-items:center;justify-content:space-between;gap:18px}.workshop-teaser h2{font-size:30px}.follow .primary,.workshop-teaser .primary{white-space:nowrap}
+@media(max-width:700px){.featured{grid-template-columns:1fr}.featured img{max-height:170px;object-fit:cover}.entries{grid-template-columns:1fr}.follow,.workshop-teaser{align-items:start;flex-direction:column}.workshop-hero{min-height:250px}.workshop .section-heading{align-items:start;flex-wrap:wrap}nav{gap:10px}.nav-link{padding:8px}}
+@media(max-width:600px){.nav{height:auto;min-height:70px;padding-block:10px;flex-wrap:wrap;gap:8px}.nav nav{width:100%;justify-content:space-between;flex-wrap:wrap}.nav nav a:nth-child(2){display:inline-flex}}
+.gallery{padding-top:36px}.gallery-note{color:var(--muted);margin-bottom:16px}
+.gallery-controls{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+.gallery-controls .filters{margin:0}.gallery-controls label{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px}
+.gallery-controls input{font:inherit;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:7px;padding:9px 12px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.gallery-card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card);display:flex;flex-direction:column;min-width:0}
+.gallery-card:hover{border-color:var(--cyan)}
+.gallery-art{aspect-ratio:16/9;background:radial-gradient(ellipse at center,#30284a,#101021 75%);display:grid;place-items:center;overflow:hidden;border-bottom:1px solid var(--line)}
+.gallery-art img{width:100%;height:100%;object-fit:contain;min-height:0}
+.gallery-body{padding:18px;display:flex;flex-direction:column;align-items:start;flex:1;gap:8px}
+.gallery-body h3{font-size:clamp(20px,2vw,28px)}.gallery-body>p:not(.tag){color:var(--muted);font-size:14px;line-height:1.55}
+.gallery-meta{display:flex;flex-wrap:wrap;gap:7px 14px;font-size:12px;color:var(--muted);margin-top:auto}
+.gallery-body a{color:var(--cyan);font-size:14px;font-weight:700}
+.gallery-card.is-featured{grid-column:1/-1;display:grid;grid-template-columns:42% 1fr}
+.gallery-card.is-featured .gallery-art{height:100%;min-height:220px;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line)}
+.gallery-card.is-featured .gallery-body{padding:clamp(20px,3vw,38px)}
+#empty{padding:24px;color:var(--muted)}
+@media(max-width:900px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.gallery-grid{grid-template-columns:1fr}.gallery-card.is-featured{display:flex}.gallery-card.is-featured .gallery-art{height:auto;min-height:0;aspect-ratio:16/9;border-right:0;border-bottom:1px solid var(--line)}.gallery-controls label{width:100%}.gallery-controls input{flex:1;min-width:0}}
+.gallery-controls select{font:inherit;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:7px;padding:9px 12px}
+
+.gallery-card[hidden]{display:none}
+.gallery-note a{color:var(--accent)}
+.date-unknown{opacity:.8}
+
+.workshop-guide{display:inline-block;margin-top:14px;padding:9px 14px;border:1px solid var(--line);border-radius:8px;color:var(--accent);font-weight:700}
+.install-link{font-size:13px;color:var(--muted)!important}
+
+.gallery-card[data-platform="mister"] .gallery-art{background:radial-gradient(ellipse at center,#263626,#101811 80%);padding:12px;box-sizing:border-box;position:relative}
+.gallery-card[data-platform="mister"] .gallery-art:has(img[src$="mister-placeholder.svg"])::after{content:"Marquee unavailable";position:absolute;bottom:8px;right:10px;color:#a9b6a8;font-size:11px}
+.gallery-card[data-art-kind="comad"] .gallery-art::after,.gallery-card[data-art-kind="pocket"] .gallery-art::after{position:absolute;bottom:7px;right:9px;color:#b6c5b4;font-size:10px;letter-spacing:.04em;background:#101811cc;padding:2px 5px;border-radius:3px}
+.gallery-card[data-art-kind="comad"] .gallery-art::after{content:"COMAD / EXPRO-02"}
+.gallery-card[data-art-kind="pocket"] .gallery-art::after{content:"Pocket artwork"}
+.collection-date{color:var(--muted);font-size:12px}
+.art-credits{margin:24px 0;color:var(--muted)}
+.art-credits summary{cursor:pointer}

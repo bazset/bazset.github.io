@@ -1,0 +1,143 @@
+# Patreon post history
+
+Source: [BAZSET Patreon sitemap](https://www.patreon.com/cw/bazset/sitemap). Dates are post dates.
+
+- **2026-12-25** — Namco System 1 (plus System 86) Arcade Collection - Analogue Pocket
+- **2026-12-25** — Sega System 16 Arcade Collection - Analogue Pocket
+- **2026-12-25** — Toaplan68K Arcade Collection - Analogue Pocket
+- **2026-12-25** — Irem M72 Arcade Collection - Analogue Pocket
+- **2026-12-25** — NintendoVS Arcade Collection - Analogue Pocket
+- **2026-12-24** — Technos6809 Arcade Collection - Analogue Pocket
+- **2026-12-23** — Diver Boy (Electronic Devices, 1992) - Analogue Pocket
+- **2026-12-23** — The Outfoxies (Namco, 1995) - Analogue Pocket
+- **2026-12-23** — Mach Breakers: Numan Athletics 2 (Namco, 1995) - Analogue Pocket
+- **2026-12-23** — Chase H.Q. (Taito, 1988) - Analogue Pocket
+- **2026-12-23** — Space Gun (Taito, 1990) - Analogue Pocket
+- **2026-12-23** — Puckman Multi (Namco / Midway, 1980) - Analogue Pocket
+- **2026-12-23** — Diver Boy (Electronic Devices, 1992) - MiSTerFPGA
+- **2026-12-23** — BAZSET Presents: Capcom Play System III (Ultra-Supreme-Quantum-Behavioral/Netlist) - Analogue Pocket
+- **2026-12-20** — EXPRO-02 Arcade Collection (Kaneko / Comad, 1990–2002) - Analogue Pocket
+- **2026-12-18** — Toki (Tad, 1989) - MiSTerFPGA & Analogue Pocket
+- **2026-12-16** — EXPRO-02 Arcade Collection (Kaneko / Comad, 1990–2002) - MiSTer FPGA [Updated Core]
+- **2026-12-16** — Locked 'n Loaded (Data East, 1994) -Analogue Pocket
+- **2026-12-16** — Dragon Gun (Data East, 1993) - Analogue Pocket
+- **2026-12-15** — Seta 68K Arcade Collection (Seta, 1988–1993) - Analogue Pocket
+- **2026-12-15** — Zero Team USA (Seibu Kaihatsu / Fabtek, 1993) - Analogue Pocket
+- **2026-12-15** — Qix (Taito, 1981) - Analogue Pocket
+- **2026-12-15** — Kyugo Arcade Collection (Kyugo, 1984–1987) - Analogue Pocket
+- **2026-12-14** — Analogue Pocket - BAZSET Pocket Manager
+- **2026-12-14** — Meikyū Jima 迷宮島 (Irem, 1988) - Analogue Pocket
+- **2026-12-14** — BAZSET Weekly #1 - Still 100% Vibe Coded!
+- **2026-12-13** — Galaxian Hardware (Namco, 1979–1982) - Analogue Pocket
+- **2026-12-13** — Dyger (Philko, 1989) - Analogue Pocket
+- **2026-12-13** — Wizard of Wor (Midway, 1981) - Analogue Pocket
+- **2026-12-13** — Taito F2 Arcade Collection (Taito, 1989–1993) - Analogue Pocket
+- **2026-12-13** — UPL Arcade Collection (UPL, 1983–1992) - Analogue Pocket
+- **2026-12-13** — Diamond Run (1989, KH Video) - Analogue Pocket
+- **2026-12-12** — Dooyong Arcade (Dooyong, 1990–1994) - Analogue Pocket
+- **2026-12-12** — BAZSET SUNDAY - DECEMBER 13, 2026
+- **2026-12-12** — Mr. Do! (Universal, 1982) - Analogue Pocket
+- **2026-12-12** — Nintendo 8080 Arcade Collection (Nintendo, 1979–1980) - Analogue Pocket
+- **2026-12-12** — Taito L System (Taito, 1988–1992) - Analogue Pocket
+- **2026-12-12** — Sega System E Arcade Multi (Sega, 1985–1988) - Analogue Pocket
+- **2026-12-12** — Sunsoft Arcade Collection (Sunsoft, 1980s) - Analogue Pocket
+- **2026-12-12** — Seicross Arcade Multi (Nichibutsu, 1984) - Analogue Pocket
+- **2026-12-12** — Irem M62 (Irem, 1984) - Analogue Pocket
+- **2026-12-12** — Mysterious Stones: Dr. John's Adventure (Technōs Japan, 1984) - Analogue Pocket
+- **2026-12-12** — The Berlin Wall (Kaneko, 1991) - Analogue Pocket
+- **2026-12-12** — Mr. Do's Castle Family (Universal, 1983) - Analogue Pocket
+- **2026-12-12** — Great 1000 Miles Rally 2 (Kaneko, 1995) - Analogue Pocket
+- **2026-12-12** — Krull (Gottlieb, 1983) - Analogue Pocket
+- **2026-12-11** — Bonk's Adventure (Hudson Soft, 1994) - Analogue Pocket
+- **2026-12-11** — Sega System 1/2 (Sega, 1983) - Analogue Pocket
+- **2026-12-11** — Gorf (Midway, 1981) - Analogue Pocket
+- **2026-12-11** — Asuka & Asuka (Taito/Visco, 1988) - Analogue Pocket
+- **2026-12-10** — Mug Smashers (Electronic Devices, 1990) - Analogue Pocket
+- **2026-12-10** — Bonze Adventure / Jigoku Meguri (Taito, 1988) - Analogue Pocket
+- **2026-12-10** — Blood Warrior (Kaneko, 1994) – Analogue Pocket
+- **2026-12-10** — Mug Smashers (Electronic Devices, 1990) - MiSTerFPGA
+- **2026-12-10** — B. Rap Boys! (Kaneko, 1992) - Analogue Pocket
+- **2026-12-09** — Pack'n Bang Bang (Kaneko, 1994) - MiSTerFPGA & Analogue Pocket
+- **2026-12-09** — CPS 3 System Preview - Analogue Pocket!
+- **2026-12-08** — Locked 'n Loaded (Data East, 1994) -MiSTerFPGA
+- **2026-12-06** — Turtle Ship (1988, Philko) - Analogue Pocket
+- **2026-12-06** — Chack'n Pop (Taito, 1983) - Analogue Pocket
+- **2026-12-04** — Dragon Gun (Data East, 1993) - MiSTerFPGA
+- **2026-11-30** — Gals Panic II (Kaneko, 1993)
+- **2026-11-24** — Space Gun (Taito, 1990) - MiSTerFPGA
+- **2026-11-24** — Rainbow Islands (Taito, 1987) Core Updates
+- **2026-11-21** — Enforce (Taito, 1989)
+- **2026-11-21** — Operation Thunderbolt (Taito, 1988)
+- **2026-11-20** — Double Axle (Taito, 1991)
+- **2026-11-13** — TX-1 (Tatsumi, 1983)
+- **2026-11-10** — Buggy Boy Junior (Tatsumi, 1985)
+- **2026-11-05** — Round Up 5: Super Delta Force! (Tatsumi, 1989)
+- **2026-11-03** — CRT ROTATION PACK #1
+- **2026-11-02** — The Berlin Wall (Kaneko, 1991) - MiSTerFPGA
+- **2026-11-02** — Donkey Kong— Horizontal CRT Edition
+- **2026-11-01** — Mustache Boy (Seibu Kaihatsu, 1987)
+- **2026-10-30** — Scion (Seibu Kaihatsu, 1984)
+- **2026-10-30** — Century Video System - 16 Games in 1 (Century Electronics, 1980s)
+- **2026-10-30** — Stinger (Seibu Kaihatsu, 1983)
+- **2026-10-29** — Wiz (Seibu Kaihatsu, 1985)
+- **2026-10-29** — Buccaneers (Duintronic, 1989)
+- **2026-10-29** — Kung-Fu Taikun (Seibu Kaihatsu, 1984)
+- **2026-10-27** — Chack'n Pop (Taito, 1983) - MiSTerFPGA
+- **2026-10-27** — Knuckle Joe (1985, Seibu Kaihatsu)
+- **2026-10-26** — Agress: Missile Daisenryaku ( 1991, Palco)
+- **2026-10-25** — Teed Off (1986, Tecmo)
+- **2026-10-25** — The Masters of Kin (Du Tech, 1988)
+- **2026-10-25** — Plump Pop (Taito, 1987)
+- **2026-10-25** — Sauro (Tecfri, 1987)
+- **2026-10-24** — Diamond Run (1989, KH Video) - MiSTerFPGA
+- **2026-10-24** — Great 1000 Miles Rally 2 (Kaneko, 1995) - MiSTerFPGA
+- **2026-10-22** — Bouncing Balls (Comad, 1991)
+- **2026-10-21** — Pushman (1990, Comad) Beta
+- **2026-10-21** — Great 1000 Mile Rally (1992, Kaneko)
+- **2026-10-20** — Reaktor (1987, Zilec)
+- **2026-10-18** — Turtle Ship (1988, Philko) Beta
+- **2026-10-18** — Aqua Jack (Taito, 1989) Beta b01
+- **2026-10-18** — Live Video: Testing out some new Cores
+- **2026-10-17** — Wonderboy in Monster Land (Sega, 1987) - MiSTerFPGA
+- **2026-10-17** — Birdie Try (Data East, 1988) Beta
+- **2026-10-13** — Juezhan Tianhuang (Fighting Emperor) — Beta
+- **2026-10-12** — Meikyuu Jima (Irem, 1988) - MiSTerFPGA
+- **2026-10-12** — Join the Slop Goblins in the Slop Hub on Discord!
+- **2026-10-11** — Blood Warrior (Kaneko, 1994) – MiSTerFPGA
+- **2026-10-10** — Live Video: B.Rap Boys Special & Blood Warrior
+- **2026-10-10** — RetroForge – Testing & First Impressions - More videos in the post!
+- **2026-10-10** — Shogun Warriors (Kaneko, 1992) Beta b01
+- **2026-10-09** — Continental Circus (Taito, 1897) Beta b01
+- **2026-10-09** — Bonk's Adventure (Hudson Soft, 1994) Beta b01
+- **2026-10-07** — Rainbow Islands (Taito, 1987) Beta b01
+- **2026-10-07** — S.C.I. (Taito, 1989) Beta b01
+- **2026-10-06** — B. Rap Boys! (Kaneko, 1992) - MiSTerFPGA
+- **2026-10-06** — Chase H.Q. (Taito, 1988) Beta b02
+- **2026-10-05** — Night Striker (Taito 1989) Beta b01
+- **2026-10-04** — Check out my intro video
+- **2026-10-01** — MiSTerFPGA - Downloader INI File
+- **2026-10-01** — Chase H.Q. (Taito, 1988) - MiSTerFPGA
+- **2026-09-30** — Nintendo Super System Beta b01
+- **2026-09-29** — Ordyne (Namco, 1988) Beta b01
+- **2026-09-24** — EXPRO-02 PCB (Kaneko/Comad) Beta - MiSTerFPGA
+- **2026-09-23** — Cadash (Taito, 1989) Beta b02
+- **2026-09-22** — Fantasia (Comad, 1994) Beta
+- **2026-09-21** — Cadash (Taito, 1989) Beta
+- **2026-09-20** — Bonze Adventure – MiSTerFPGA
+- **2026-09-20** — The Maze of Flott (Taito, 1989) Beta
+- **2026-09-20** — Cadash (Taito, 1989) Beta
+- **2026-09-19** — Asuka & Asuka (Taito/Visco, 1988) - MiSTerFPGA
+- **2026-09-19** — Galmedes (Visco, 1992) Beta
+- **2026-09-19** — U.N. Defense Force: Earth Joker (Visco, 1993) Beta
+- **2026-09-17** — Bonze Adventure / Jigoku Meguri (Taito, 1988) Beta
+- **2026-09-16** — Volfied (Taito, 1987)
+- **2026-09-16** — 🌈 Rainbow Islands (Taito, 1987)
+- **2026-09-12** — Krull Core Update: Controls Setup
+- **2026-09-10** — Krull (1983, D. Gottlieb & Co.) - MiSTerFPGA
+- **2026-09-05** — Gigandes (East Technology, 1989)
+- **2026-08-18** — Superman (Taito, 1988) Beta
+- **2026-08-14** — Twin Hawk/Daisenpu (Toaplan, 1989)
+- **2026-08-13** — New Beta Builds: Rainbow Islands & Volfied!
+- **2026-08-07** — Volfied Beta is Live on GitHub!
+- **2026-08-06** — Rainbow Islands & Rainbow Islands Extra Beta Core
+- **2026-08-04** — Rainbow Islands (Taito, 1987) Beta - now with sound!

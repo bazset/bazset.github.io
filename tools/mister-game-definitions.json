@@ -1,0 +1,881 @@
+{
+  "repository": "bazset/MiSTer_BAZSET",
+  "revision": "65e6c223215f8b0677297d40f85582fb2be5d3d5",
+  "entries": [
+    {
+      "name": "1000 Miglia - Great 1000 Miles Rally",
+      "path": "_Arcade/_BAZSET/1000 Miglia - Great 1000 Miles Rally.mra",
+      "rbf": "KanekoFamily",
+      "setname": "gtmr",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/1000%20Miglia%20-%20Great%201000%20Miles%20Rally.mra"
+    },
+    {
+      "name": "Agress - Missile Daisenryaku (Japan)",
+      "path": "_Arcade/_BAZSET/Agress - Missile Daisenryaku (Japan).mra",
+      "rbf": "Arcade-Agress",
+      "setname": "agress",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Agress%20-%20Missile%20Daisenryaku%20%28Japan%29.mra"
+    },
+    {
+      "name": "Aqua Jack (World)",
+      "path": "_Arcade/_BAZSET/Aqua Jack (World).mra",
+      "rbf": "Aqua_Jack",
+      "setname": "aquajack",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Aqua%20Jack%20%28World%29.mra"
+    },
+    {
+      "name": "Asuka & Asuka (World)",
+      "path": "_Arcade/_BAZSET/Asuka & Asuka (World).mra",
+      "rbf": "Asuka_bazset",
+      "setname": "asuka",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Asuka%20%26%20Asuka%20%28World%29.mra"
+    },
+    {
+      "name": "B.Rap Boys (World)",
+      "path": "_Arcade/_BAZSET/B.Rap Boys (World).mra",
+      "rbf": "BRapBoys_bazset",
+      "setname": "brapboys",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/B.Rap%20Boys%20%28World%29.mra"
+    },
+    {
+      "name": "B.Rap Boys Special (World, newer)",
+      "path": "_Arcade/_BAZSET/B.Rap Boys Special (World, newer).mra",
+      "rbf": "Arcade-BRapBoysSpecial",
+      "setname": "brapboysp",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/B.Rap%20Boys%20Special%20%28World%2C%20newer%29.mra"
+    },
+    {
+      "name": "Birdie Try (Japan, revision 2, revision 1 MCU)",
+      "path": "_Arcade/_BAZSET/Birdie Try (Japan, revision 2, revision 1 MCU).mra",
+      "rbf": "bazbirdtry",
+      "setname": "birdtry",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Birdie%20Try%20%28Japan%2C%20revision%202%2C%20revision%201%20MCU%29.mra"
+    },
+    {
+      "name": "Blood Warrior",
+      "path": "_Arcade/_BAZSET/Blood Warrior.mra",
+      "rbf": "KanekoFamily",
+      "setname": "bloodwar",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Blood%20Warrior.mra"
+    },
+    {
+      "name": "Bomb Jack",
+      "path": "_Arcade/_BAZSET/Bomb Jack.mra",
+      "rbf": "Arcade-BombJackCRT",
+      "setname": "bombjack",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Bomb%20Jack.mra"
+    },
+    {
+      "name": "Bonk's Adventure (World)",
+      "path": "_Arcade/_BAZSET/Bonk's Adventure (World).mra",
+      "rbf": "KanekoFamily",
+      "setname": "bonkadv",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Bonk%27s%20Adventure%20%28World%29.mra"
+    },
+    {
+      "name": "Bonze Adventure (World)",
+      "path": "_Arcade/_BAZSET/Bonze Adventure (World).mra",
+      "rbf": "BonzeAdventure_bazset",
+      "setname": "bonzeadv",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Bonze%20Adventure%20%28World%29.mra"
+    },
+    {
+      "name": "Bouncing Balls (Comad, 1991)",
+      "path": "_Arcade/_BAZSET/Bouncing Balls (Comad, 1991).mra",
+      "rbf": "suck_my_bouncing_balls",
+      "setname": "bballs",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Bouncing%20Balls%20%28Comad%2C%201991%29.mra"
+    },
+    {
+      "name": "Buccaneers (set 1)",
+      "path": "_Arcade/_BAZSET/Buccaneers (set 1).mra",
+      "rbf": "Arcade-Buccaneers",
+      "setname": "buccanrs",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Buccaneers%20%28set%201%29.mra"
+    },
+    {
+      "name": "Buggy Boy Junior",
+      "path": "_Arcade/_BAZSET/Buggy Boy Junior.mra",
+      "rbf": "Arcade-BuggyBoyJunior",
+      "setname": "buggyboyjr",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Buggy%20Boy%20Junior.mra"
+    },
+    {
+      "name": "Cadash (World)",
+      "path": "_Arcade/_BAZSET/Cadash (World).mra",
+      "rbf": "Cadash_bazset",
+      "setname": "cadash",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Cadash%20%28World%29.mra"
+    },
+    {
+      "name": "Chack'n Pop",
+      "path": "_Arcade/_BAZSET/Chack'n Pop.mra",
+      "rbf": "Arcade-ChacknPop",
+      "setname": "chaknpop",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Chack%27n%20Pop.mra"
+    },
+    {
+      "name": "Chase HQ (World)",
+      "path": "_Arcade/_BAZSET/Chase HQ (World).mra",
+      "rbf": "Chase_HQ_bazset",
+      "setname": "chasehq",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Chase%20HQ%20%28World%29.mra"
+    },
+    {
+      "name": "Choplifter (unprotected)",
+      "path": "_Arcade/_BAZSET/Choplifter (unprotected).mra",
+      "rbf": "Arcade-SEGASYS1_B23_FULL",
+      "setname": "chopliftu",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Choplifter%20%28unprotected%29.mra"
+    },
+    {
+      "name": "Commando",
+      "path": "_Arcade/_BAZSET/Commando.mra",
+      "rbf": "Arcade-CommandoCRT",
+      "setname": "commando",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Commando.mra"
+    },
+    {
+      "name": "Continental Circus (World)",
+      "path": "_Arcade/_BAZSET/Continental Circus (World).mra",
+      "rbf": "Continental_Circus",
+      "setname": "contcirc",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Continental%20Circus%20%28World%29.mra"
+    },
+    {
+      "name": "Diamond Run",
+      "path": "_Arcade/_BAZSET/Diamond Run.mra",
+      "rbf": "BAZDIAMRUN",
+      "setname": "diamrun",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Diamond%20Run.mra"
+    },
+    {
+      "name": "Diver Boy",
+      "path": "_Arcade/_BAZSET/Diver Boy.mra",
+      "rbf": "Arcade-DiverBoy",
+      "setname": "diverboy",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Diver%20Boy.mra"
+    },
+    {
+      "name": "Donkey Kong 3",
+      "path": "_Arcade/_BAZSET/Donkey Kong 3.mra",
+      "rbf": "Arcade-DonkeyKong3CRT",
+      "setname": "dkong3",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Donkey%20Kong%203.mra"
+    },
+    {
+      "name": "Donkey Kong Junior",
+      "path": "_Arcade/_BAZSET/Donkey Kong Junior.mra",
+      "rbf": "Arcade-DonkeyKongJuniorCRT",
+      "setname": "dkongjr",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Donkey%20Kong%20Junior.mra"
+    },
+    {
+      "name": "Donkey Kong",
+      "path": "_Arcade/_BAZSET/Donkey Kong.mra",
+      "rbf": "Arcade-DonkeyKongCRT",
+      "setname": "dkong",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Donkey%20Kong.mra"
+    },
+    {
+      "name": "Double Axle (US)",
+      "path": "_Arcade/_BAZSET/Double Axle (US).mra",
+      "rbf": "Double_Axle",
+      "setname": "dblaxle",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Double%20Axle%20%28US%29.mra"
+    },
+    {
+      "name": "Dragon Gun (US)",
+      "path": "_Arcade/_BAZSET/Dragon Gun (US).mra",
+      "rbf": "Arcade-DragonGunB01",
+      "setname": "dragngun",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Dragon%20Gun%20%28US%29.mra"
+    },
+    {
+      "name": "Enforce (World)",
+      "path": "_Arcade/_BAZSET/Enforce (World).mra",
+      "rbf": "Arcade_Enforce",
+      "setname": "enforce",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Enforce%20%28World%29.mra"
+    },
+    {
+      "name": "Galmedes (Japan)",
+      "path": "_Arcade/_BAZSET/Galmedes (Japan).mra",
+      "rbf": "Galmedes_bazset",
+      "setname": "galmedes",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Galmedes%20%28Japan%29.mra"
+    },
+    {
+      "name": "Gals Panic II (English)",
+      "path": "_Arcade/_BAZSET/Gals Panic II (English).mra",
+      "rbf": "Arcade-GalsPanic2",
+      "setname": "galpani2e",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Gals%20Panic%20II%20%28English%29.mra"
+    },
+    {
+      "name": "Gals Panic II - Quiz Version",
+      "path": "_Arcade/_BAZSET/Gals Panic II - Quiz Version.mra",
+      "rbf": "Arcade-GalsPanic2",
+      "setname": "gp2quiz",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Gals%20Panic%20II%20-%20Quiz%20Version.mra"
+    },
+    {
+      "name": "Gals Panic II - Special Edition",
+      "path": "_Arcade/_BAZSET/Gals Panic II - Special Edition.mra",
+      "rbf": "Arcade-GalsPanic2",
+      "setname": "gp2se",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Gals%20Panic%20II%20-%20Special%20Edition.mra"
+    },
+    {
+      "name": "Gigandes (World)",
+      "path": "_Arcade/_BAZSET/Gigandes (World).mra",
+      "rbf": "Gigandes_bazset",
+      "setname": "gigandes",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Gigandes%20%28World%29.mra"
+    },
+    {
+      "name": "Juezhan Tianhuang",
+      "path": "_Arcade/_BAZSET/Juezhan Tianhuang.mra",
+      "rbf": "Juezhan_Tianhuang",
+      "setname": "jzth",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Juezhan%20Tianhuang.mra"
+    },
+    {
+      "name": "Knuckle Joe (set 1)",
+      "path": "_Arcade/_BAZSET/Knuckle Joe (set 1).mra",
+      "rbf": "Arcade-KnuckleJoe",
+      "setname": "kncljoe",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Knuckle%20Joe%20%28set%201%29.mra"
+    },
+    {
+      "name": "Krull",
+      "path": "_Arcade/_BAZSET/Krull.mra",
+      "rbf": "Krull_bazset",
+      "setname": "krull",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Krull.mra"
+    },
+    {
+      "name": "Kung-Fu Taikun",
+      "path": "_Arcade/_BAZSET/Kung-Fu Taikun.mra",
+      "rbf": "Arcade-KungFuTaikun",
+      "setname": "kungfut",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Kung-Fu%20Taikun.mra"
+    },
+    {
+      "name": "Locked n Loaded (US)",
+      "path": "_Arcade/_BAZSET/Locked n Loaded (US).mra",
+      "rbf": "Arcade-LockedNLoadedB01",
+      "setname": "lockloadu",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Locked%20n%20Loaded%20%28US%29.mra"
+    },
+    {
+      "name": "Maze of Flott (Japan)",
+      "path": "_Arcade/_BAZSET/Maze of Flott (Japan).mra",
+      "rbf": "MazeOfFlott_bazset",
+      "setname": "mofflott",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Maze%20of%20Flott%20%28Japan%29.mra"
+    },
+    {
+      "name": "Meikyu Jima (Japan)",
+      "path": "_Arcade/_BAZSET/Meikyu Jima (Japan).mra",
+      "rbf": "kickle",
+      "setname": "kikcubic",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Meikyu%20Jima%20%28Japan%29.mra"
+    },
+    {
+      "name": "Mille Miglia 2",
+      "path": "_Arcade/_BAZSET/Mille Miglia 2.mra",
+      "rbf": "MilleMiglia2_bazset",
+      "setname": "gtmr2a",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Mille%20Miglia%202.mra"
+    },
+    {
+      "name": "Mug Smashers",
+      "path": "_Arcade/_BAZSET/Mug Smashers.mra",
+      "rbf": "Arcade-MugSmashers",
+      "setname": "mugsmash",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Mug%20Smashers.mra"
+    },
+    {
+      "name": "Mustache Boy (Japan)",
+      "path": "_Arcade/_BAZSET/Mustache Boy (Japan).mra",
+      "rbf": "Arcade-MustacheBoy",
+      "setname": "mustache",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Mustache%20Boy%20%28Japan%29.mra"
+    },
+    {
+      "name": "Night Striker (World)",
+      "path": "_Arcade/_BAZSET/Night Striker (World).mra",
+      "rbf": "Night_Striker_bazset",
+      "setname": "nightstr",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Night%20Striker%20%28World%29.mra"
+    },
+    {
+      "name": "Operation Thunderbolt (World)",
+      "path": "_Arcade/_BAZSET/Operation Thunderbolt (World).mra",
+      "rbf": "Operation_Thunderbolt_b01",
+      "setname": "othunder",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Operation%20Thunderbolt%20%28World%29.mra"
+    },
+    {
+      "name": "Ordyne (Japan, English Version)",
+      "path": "_Arcade/_BAZSET/Ordyne (Japan, English Version).mra",
+      "rbf": "Ordyne_bazset",
+      "setname": "ordyneje",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Ordyne%20%28Japan%2C%20English%20Version%29.mra"
+    },
+    {
+      "name": "Pack'n Bang Bang",
+      "path": "_Arcade/_BAZSET/Pack'n Bang Bang.mra",
+      "rbf": "Arcade-PackNBangBang",
+      "setname": "packbang",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Pack%27n%20Bang%20Bang.mra"
+    },
+    {
+      "name": "Plump Pop (Japan)",
+      "path": "_Arcade/_BAZSET/Plump Pop (Japan).mra",
+      "rbf": "PlumpPop_BAZSET_B01",
+      "setname": "plumppop",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Plump%20Pop%20%28Japan%29.mra"
+    },
+    {
+      "name": "Power Wheels (Japan)",
+      "path": "_Arcade/_BAZSET/Power Wheels (Japan).mra",
+      "rbf": "Double_Axle",
+      "setname": "pwheelsj",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Power%20Wheels%20%28Japan%29.mra"
+    },
+    {
+      "name": "Pushman (American Sammy license)",
+      "path": "_Arcade/_BAZSET/Pushman (American Sammy license).mra",
+      "rbf": "bazsetpushman",
+      "setname": "pushmans",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Pushman%20%28American%20Sammy%20license%29.mra"
+    },
+    {
+      "name": "Rainbow Islands (World, rev 2, set 1)",
+      "path": "_Arcade/_BAZSET/Rainbow Islands (World, rev 2, set 1).mra",
+      "rbf": "Rainbow_Islands_B02",
+      "setname": "rbisland",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Rainbow%20Islands%20%28World%2C%20rev%202%2C%20set%201%29.mra"
+    },
+    {
+      "name": "Rainbow Islands - Extra Version",
+      "path": "_Arcade/_BAZSET/Rainbow Islands - Extra Version.mra",
+      "rbf": "Rainbow_Islands_B02",
+      "setname": "rbislande",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Rainbow%20Islands%20-%20Extra%20Version.mra"
+    },
+    {
+      "name": "Reaktor",
+      "path": "_Arcade/_BAZSET/Reaktor.mra",
+      "rbf": "Reaktor_bazset",
+      "setname": "reaktor",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Reaktor.mra"
+    },
+    {
+      "name": "Round Up 5 - Super Delta Force",
+      "path": "_Arcade/_BAZSET/Round Up 5 - Super Delta Force.mra",
+      "rbf": "Arcade-RoundUp5",
+      "setname": "roundup5",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Round%20Up%205%20-%20Super%20Delta%20Force.mra"
+    },
+    {
+      "name": "SCI (World)",
+      "path": "_Arcade/_BAZSET/SCI (World).mra",
+      "rbf": "SCI_bazset",
+      "setname": "sci",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/SCI%20%28World%29.mra"
+    },
+    {
+      "name": "Sauro (Tecfri 1987)",
+      "path": "_Arcade/_BAZSET/Sauro (Tecfri 1987).mra",
+      "rbf": "Arcade-Sauro",
+      "setname": "sauro",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Sauro%20%28Tecfri%201987%29.mra"
+    },
+    {
+      "name": "Scion",
+      "path": "_Arcade/_BAZSET/Scion.mra",
+      "rbf": "Arcade-Scion",
+      "setname": "scion",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Scion.mra"
+    },
+    {
+      "name": "Shogun Warriors (World)",
+      "path": "_Arcade/_BAZSET/Shogun Warriors (World).mra",
+      "rbf": "ShogunWarriors_bazset",
+      "setname": "shogwarr",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Shogun%20Warriors%20%28World%29.mra"
+    },
+    {
+      "name": "Space Gun (World)",
+      "path": "_Arcade/_BAZSET/Space Gun (World).mra",
+      "rbf": "Space_Gun",
+      "setname": "spacegun",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Space%20Gun%20%28World%29.mra"
+    },
+    {
+      "name": "Stinger",
+      "path": "_Arcade/_BAZSET/Stinger.mra",
+      "rbf": "Arcade-Stinger",
+      "setname": "stinger",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Stinger.mra"
+    },
+    {
+      "name": "Superman",
+      "path": "_Arcade/_BAZSET/Superman.mra",
+      "rbf": "Superman_bazset",
+      "setname": "superman",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Superman.mra"
+    },
+    {
+      "name": "TX-1",
+      "path": "_Arcade/_BAZSET/TX-1.mra",
+      "rbf": "Arcade-TX1",
+      "setname": "tx1",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/TX-1.mra"
+    },
+    {
+      "name": "Tee'd Off (World)",
+      "path": "_Arcade/_BAZSET/Tee'd Off (World).mra",
+      "rbf": "Tee_d_Off_bazset",
+      "setname": "teedoff",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Tee%27d%20Off%20%28World%29.mra"
+    },
+    {
+      "name": "The Berlin Wall (World)",
+      "path": "_Arcade/_BAZSET/The Berlin Wall (World).mra",
+      "rbf": "Arcade-BerlinWall",
+      "setname": "berlwall",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/The%20Berlin%20Wall%20%28World%29.mra"
+    },
+    {
+      "name": "The Masters of Kin",
+      "path": "_Arcade/_BAZSET/The Masters of Kin.mra",
+      "rbf": "mastkin",
+      "setname": "mastkin",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/The%20Masters%20of%20Kin.mra"
+    },
+    {
+      "name": "Time Pilot '84",
+      "path": "_Arcade/_BAZSET/Time Pilot '84.mra",
+      "rbf": "Arcade-TimePilot84CRT",
+      "setname": "tp84",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Time%20Pilot%20%2784.mra"
+    },
+    {
+      "name": "Toki (World)",
+      "path": "_Arcade/_BAZSET/Toki (World).mra",
+      "rbf": "Arcade-Toki",
+      "setname": "toki",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Toki%20%28World%29.mra"
+    },
+    {
+      "name": "Turtle Ship (North America)",
+      "path": "_Arcade/_BAZSET/Turtle Ship (North America).mra",
+      "rbf": "bazturtship",
+      "setname": "turtship",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Turtle%20Ship%20%28North%20America%29.mra"
+    },
+    {
+      "name": "Twin Hawk (US)",
+      "path": "_Arcade/_BAZSET/Twin Hawk (US).mra",
+      "rbf": "TwinHawk_bazset",
+      "setname": "twinhawk",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Twin%20Hawk%20%28US%29.mra"
+    },
+    {
+      "name": "U.N. Defense Force - Earth Joker (US-Japan, set 1)",
+      "path": "_Arcade/_BAZSET/U.N. Defense Force - Earth Joker (US-Japan, set 1).mra",
+      "rbf": "EarthJoker_bazset",
+      "setname": "earthjkr",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/U.N.%20Defense%20Force%20-%20Earth%20Joker%20%28US-Japan%2C%20set%201%29.mra"
+    },
+    {
+      "name": "UFO Senshi Yohko Chan (B13 EXPERIMENTAL)",
+      "path": "_Arcade/_BAZSET/UFO Senshi Yohko Chan (B13 EXPERIMENTAL).mra",
+      "rbf": "Arcade-SEGASYS1_B23_FULL",
+      "setname": "ufosensi",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/UFO%20Senshi%20Yohko%20Chan%20%28B13%20EXPERIMENTAL%29.mra"
+    },
+    {
+      "name": "Volfied (World, rev 1)",
+      "path": "_Arcade/_BAZSET/Volfied (World, rev 1).mra",
+      "rbf": "Volfied",
+      "setname": "volfied",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Volfied%20%28World%2C%20rev%201%29.mra"
+    },
+    {
+      "name": "Wiz",
+      "path": "_Arcade/_BAZSET/Wiz.mra",
+      "rbf": "Arcade-Wiz",
+      "setname": "wiz",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Wiz.mra"
+    },
+    {
+      "name": "Wonder Boy (World English, 315-5177)",
+      "path": "_Arcade/_BAZSET/Wonder Boy (World English, 315-5177).mra",
+      "rbf": "Arcade-SEGASYS1_B23_FULL",
+      "setname": "wboy",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Wonder%20Boy%20%28World%20English%2C%20315-5177%29.mra"
+    },
+    {
+      "name": "Wonder Boy in Monster Land (English VC Decrypted)",
+      "path": "_Arcade/_BAZSET/Wonder Boy in Monster Land (English VC Decrypted).mra",
+      "rbf": "Arcade-SEGASYS1_B23_FULL",
+      "setname": "wbmlvcd",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Wonder%20Boy%20in%20Monster%20Land%20%28English%20VC%20Decrypted%29.mra"
+    },
+    {
+      "name": "Cosmos (CVS)",
+      "path": "_Arcade/_BAZSET/_CVS/Cosmos (CVS).mra",
+      "rbf": "BAZSET_CVS",
+      "setname": "cosmos",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_CVS/Cosmos%20%28CVS%29.mra"
+    },
+    {
+      "name": "Dark Warrior (CVS)",
+      "path": "_Arcade/_BAZSET/_CVS/Dark Warrior (CVS).mra",
+      "rbf": "BAZSET_CVS",
+      "setname": "darkwar",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_CVS/Dark%20Warrior%20%28CVS%29.mra"
+    },
+    {
+      "name": "Dazzler (CVS)",
+      "path": "_Arcade/_BAZSET/_CVS/Dazzler (CVS).mra",
+      "rbf": "BAZSET_CVS",
+      "setname": "dazzler",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_CVS/Dazzler%20%28CVS%29.mra"
+    },
+    {
+      "name": "Digger (CVS)",
+      "path": "_Arcade/_BAZSET/_CVS/Digger (CVS).mra",
+      "rbf": "BAZSET_CVS",
+      "setname": "diggerc",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_CVS/Digger%20%28CVS%29.mra"
+    },
+    {
+      "name": "Gold Bug (CVS)",
+      "path": "_Arcade/_BAZSET/_CVS/Gold Bug (CVS).mra",
+      "rbf": "BAZSET_CVS",
+      "setname": "goldbug",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_CVS/Gold%20Bug%20%28CVS%29.mra"
+    },
+    {
+      "name": "Heart Attack (CVS)",
+      "path": "_Arcade/_BAZSET/_CVS/Heart Attack (CVS).mra",
+      "rbf": "BAZSET_CVS",
+      "setname": "heartatk",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_CVS/Heart%20Attack%20%28CVS%29.mra"
+    },
+    {
+      "name": "Hero (CVS)",
+      "path": "_Arcade/_BAZSET/_CVS/Hero (CVS).mra",
+      "rbf": "BAZSET_CVS",
+      "setname": "hero",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_CVS/Hero%20%28CVS%29.mra"
+    },
+    {
+      "name": "Hunchback (CVS)",
+      "path": "_Arcade/_BAZSET/_CVS/Hunchback (CVS).mra",
+      "rbf": "BAZSET_CVS",
+      "setname": "hunchbak",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_CVS/Hunchback%20%28CVS%29.mra"
+    },
+    {
+      "name": "Hunchback Olympic (CVS)",
+      "path": "_Arcade/_BAZSET/_CVS/Hunchback Olympic (CVS).mra",
+      "rbf": "BAZSET_CVS",
+      "setname": "huncholy",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_CVS/Hunchback%20Olympic%20%28CVS%29.mra"
+    },
+    {
+      "name": "Logger (CVS)",
+      "path": "_Arcade/_BAZSET/_CVS/Logger (CVS).mra",
+      "rbf": "BAZSET_CVS",
+      "setname": "logger",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_CVS/Logger%20%28CVS%29.mra"
+    },
+    {
+      "name": "Radar Zone (CVS)",
+      "path": "_Arcade/_BAZSET/_CVS/Radar Zone (CVS).mra",
+      "rbf": "BAZSET_CVS",
+      "setname": "radarzon",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_CVS/Radar%20Zone%20%28CVS%29.mra"
+    },
+    {
+      "name": "Raiders (CVS)",
+      "path": "_Arcade/_BAZSET/_CVS/Raiders (CVS).mra",
+      "rbf": "BAZSET_CVS",
+      "setname": "raiders",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_CVS/Raiders%20%28CVS%29.mra"
+    },
+    {
+      "name": "Space Fortress (CVS)",
+      "path": "_Arcade/_BAZSET/_CVS/Space Fortress (CVS).mra",
+      "rbf": "BAZSET_CVS",
+      "setname": "spacefrt",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_CVS/Space%20Fortress%20%28CVS%29.mra"
+    },
+    {
+      "name": "Superbike (CVS)",
+      "path": "_Arcade/_BAZSET/_CVS/Superbike (CVS).mra",
+      "rbf": "BAZSET_CVS",
+      "setname": "superbik",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_CVS/Superbike%20%28CVS%29.mra"
+    },
+    {
+      "name": "Video Eight Ball (CVS)",
+      "path": "_Arcade/_BAZSET/_CVS/Video Eight Ball (CVS).mra",
+      "rbf": "BAZSET_CVS",
+      "setname": "8ball",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_CVS/Video%20Eight%20Ball%20%28CVS%29.mra"
+    },
+    {
+      "name": "Wall Street (CVS)",
+      "path": "_Arcade/_BAZSET/_CVS/Wall Street (CVS).mra",
+      "rbf": "BAZSET_CVS",
+      "setname": "wallst",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_CVS/Wall%20Street%20%28CVS%29.mra"
+    },
+    {
+      "name": "Fantasia (940307 PCB)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Fantasia (940307 PCB).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "fantasiaa",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Fantasia%20%28940307%20PCB%29.mra"
+    },
+    {
+      "name": "Fantasia (940429 PCB, set 1)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Fantasia (940429 PCB, set 1).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "fantasia",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Fantasia%20%28940429%20PCB%2C%20set%201%29.mra"
+    },
+    {
+      "name": "Fantasia (940429 PCB, set 2)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Fantasia (940429 PCB, set 2).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "fantasiab",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Fantasia%20%28940429%20PCB%2C%20set%202%29.mra"
+    },
+    {
+      "name": "Fantasia (940803 PCB)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Fantasia (940803 PCB).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "fantasian",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Fantasia%20%28940803%20PCB%29.mra"
+    },
+    {
+      "name": "Fantasia II (1998)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Fantasia II (1998).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "fantsia2n",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Fantasia%20II%20%281998%29.mra"
+    },
+    {
+      "name": "Fantasia II (Explicit)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Fantasia II (Explicit).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "fantsia2",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Fantasia%20II%20%28Explicit%29.mra"
+    },
+    {
+      "name": "Fantasia II (Less Explicit)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Fantasia II (Less Explicit).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "fantsia2a",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Fantasia%20II%20%28Less%20Explicit%29.mra"
+    },
+    {
+      "name": "Fantasy '95",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Fantasy '95.mra",
+      "rbf": "EXPRO02B96",
+      "setname": "fantsy95",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Fantasy%20%2795.mra"
+    },
+    {
+      "name": "Gals Hustler (set 1)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Gals Hustler (set 1).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "galhustl",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Gals%20Hustler%20%28set%201%29.mra"
+    },
+    {
+      "name": "Gals Hustler (set 2)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Gals Hustler (set 2).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "galhustla",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Gals%20Hustler%20%28set%202%29.mra"
+    },
+    {
+      "name": "Gals Panic (Export, EXPRO-02 PCB)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Gals Panic (Export, EXPRO-02 PCB).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "galsnew",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Gals%20Panic%20%28Export%2C%20EXPRO-02%20PCB%29.mra"
+    },
+    {
+      "name": "Gals Panic (Japan, EXPRO-02 PCB)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Gals Panic (Japan, EXPRO-02 PCB).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "galsnewj",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Gals%20Panic%20%28Japan%2C%20EXPRO-02%20PCB%29.mra"
+    },
+    {
+      "name": "Gals Panic (Korea, EXPRO-02 PCB)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Gals Panic (Korea, EXPRO-02 PCB).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "galsnewk",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Gals%20Panic%20%28Korea%2C%20EXPRO-02%20PCB%29.mra"
+    },
+    {
+      "name": "Gals Panic (Taiwan, EXPRO-02 PCB)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Gals Panic (Taiwan, EXPRO-02 PCB).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "galsnewt",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Gals%20Panic%20%28Taiwan%2C%20EXPRO-02%20PCB%29.mra"
+    },
+    {
+      "name": "Gals Panic (US, EXPRO-02 PCB)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Gals Panic (US, EXPRO-02 PCB).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "galsnewu",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Gals%20Panic%20%28US%2C%20EXPRO-02%20PCB%29.mra"
+    },
+    {
+      "name": "Hot Night",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Hot Night.mra",
+      "rbf": "EXPRO02B96",
+      "setname": "hotnight",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Hot%20Night.mra"
+    },
+    {
+      "name": "Miss Mister World '96 (Nude)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Miss Mister World '96 (Nude).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "missmw96",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Miss%20Mister%20World%20%2796%20%28Nude%29.mra"
+    },
+    {
+      "name": "Miss World '96 (Nude) (C-3000A PCB, set 1)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Miss World '96 (Nude) (C-3000A PCB, set 1).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "missw96",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Miss%20World%20%2796%20%28Nude%29%20%28C-3000A%20PCB%2C%20set%201%29.mra"
+    },
+    {
+      "name": "Miss World '96 (Nude) (C-3000A PCB, set 2)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Miss World '96 (Nude) (C-3000A PCB, set 2).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "missw96a",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Miss%20World%20%2796%20%28Nude%29%20%28C-3000A%20PCB%2C%20set%202%29.mra"
+    },
+    {
+      "name": "Miss World '96 (Nude) (C-3000A PCB, set 3)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Miss World '96 (Nude) (C-3000A PCB, set 3).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "missw96b",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Miss%20World%20%2796%20%28Nude%29%20%28C-3000A%20PCB%2C%20set%203%29.mra"
+    },
+    {
+      "name": "Miss World '96 (Nude) (C-3000B PCB)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Miss World '96 (Nude) (C-3000B PCB).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "missw96c",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Miss%20World%20%2796%20%28Nude%29%20%28C-3000B%20PCB%29.mra"
+    },
+    {
+      "name": "Miss World 2002 (Daigom license)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Miss World 2002 (Daigom license).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "missw02d",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Miss%20World%202002%20%28Daigom%20license%29.mra"
+    },
+    {
+      "name": "Miss World 2002",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Miss World 2002.mra",
+      "rbf": "EXPRO02B96",
+      "setname": "missw02",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Miss%20World%202002.mra"
+    },
+    {
+      "name": "New Fantasia (1994 copyright)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/New Fantasia (1994 copyright).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "newfanta",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/New%20Fantasia%20%281994%20copyright%29.mra"
+    },
+    {
+      "name": "New Fantasia (1995 copyright)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/New Fantasia (1995 copyright).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "newfant",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/New%20Fantasia%20%281995%20copyright%29.mra"
+    },
+    {
+      "name": "Pocket Gals V.I.P (set 1)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Pocket Gals V.I.P (set 1).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "pgalvip",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Pocket%20Gals%20V.I.P%20%28set%201%29.mra"
+    },
+    {
+      "name": "Pocket Gals V.I.P (set 2)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Pocket Gals V.I.P (set 2).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "pgalvipa",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Pocket%20Gals%20V.I.P%20%28set%202%29.mra"
+    },
+    {
+      "name": "Super Miss World",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Super Miss World.mra",
+      "rbf": "EXPRO02B96",
+      "setname": "smissw",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Super%20Miss%20World.mra"
+    },
+    {
+      "name": "Super Model II",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Super Model II.mra",
+      "rbf": "EXPRO02B96",
+      "setname": "supmodl2",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Super%20Model%20II.mra"
+    },
+    {
+      "name": "Super Model",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Super Model.mra",
+      "rbf": "EXPRO02B96",
+      "setname": "supmodel",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Super%20Model.mra"
+    },
+    {
+      "name": "WOW New Fantasia (Explicit)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/WOW New Fantasia (Explicit).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "wownfant",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/WOW%20New%20Fantasia%20%28Explicit%29.mra"
+    },
+    {
+      "name": "WOW New Fantasia",
+      "path": "_Arcade/_BAZSET/_EXPRO02/WOW New Fantasia.mra",
+      "rbf": "EXPRO02B96",
+      "setname": "wownfanta",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/WOW%20New%20Fantasia.mra"
+    },
+    {
+      "name": "Zip & Zap (Explicit)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Zip & Zap (Explicit).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "zipzap",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Zip%20%26%20Zap%20%28Explicit%29.mra"
+    },
+    {
+      "name": "Zip & Zap (Less Explicit)",
+      "path": "_Arcade/_BAZSET/_EXPRO02/Zip & Zap (Less Explicit).mra",
+      "rbf": "EXPRO02B96",
+      "setname": "zipzapa",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/_EXPRO02/Zip%20%26%20Zap%20%28Less%20Explicit%29.mra"
+    }
+  ]
+}

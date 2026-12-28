@@ -1,0 +1,59 @@
+"""Add public BAZSET MiSTer game definitions to the Workshop gallery."""
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import quote
+import html
+import json
+import re
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+page = ROOT / 'workshop.html'
+source = page.read_text(encoding='utf-8')
+
+
+def normalized(name):
+    return re.sub(r'[^a-z0-9]+', ' ', name.lower()).strip()
+
+
+class PocketArt(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.name = None
+        self.art = {}
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == 'article':
+            self.name = attrs.get('data-name') if attrs.get('data-platform') == 'pocket' else None
+        if tag == 'img' and self.name and 'workshop-art/' in attrs.get('src', ''):
+            self.art[normalized(self.name)] = attrs['src']
+
+
+manifest_path = ROOT / 'tools' / 'mister-marquee-sources.json'
+marquees = json.loads(manifest_path.read_text(encoding='utf-8'))['matches'] if manifest_path.exists() else {}
+tree = json.loads(subprocess.check_output(['gh', 'api', 'repos/bazset/MiSTer_BAZSET/git/trees/main?recursive=1']))
+if tree.get('truncated'):
+    raise ValueError('MiSTer tree is incomplete')
+paths = sorted((item['path'] for item in tree['tree'] if item['type'] == 'blob'
+                and item['path'].startswith('_Arcade/_BAZSET/') and item['path'].lower().endswith('.mra')), key=str.lower)
+cards = []
+for path in paths:
+    name = Path(path).stem
+    base = re.sub(r'(\s*\([^()]*\))+$', '', name)
+    image = marquees.get(name, {}).get('file', 'assets/mister-placeholder.svg')
+    url = 'https://github.com/bazset/MiSTer_BAZSET/blob/main/' + quote(path)
+    cards.append(f'<article class="gallery-card" data-platform="mister" data-type="released" data-name="{html.escape(name, quote=True)}">'
+                 f'<div class="gallery-art"><img src="{html.escape(image)}" alt="" loading="lazy"></div>'
+                 f'<div class="gallery-body"><p class="tag">MiSTer FPGA · Game definition</p>'
+                 f'<h3>{html.escape(name)}</h3><a href="{html.escape(url)}">View MRA on GitHub ↗</a></div></article>')
+source, count = re.subn(r'<!-- MISTER START -->.*?<!-- MISTER END -->',
+                        '<!-- MISTER START -->\n' + '\n'.join(cards) + '\n<!-- MISTER END -->', source, flags=re.S)
+if count != 1:
+    raise ValueError('MiSTer gallery markers missing')
+page.write_text(source, encoding='utf-8')
+print(f'Added {len(cards)} public MiSTer game definitions.')
+
+subprocess.run([sys.executable, str(ROOT / 'tools' / 'apply-patreon-dates.py')], check=True)
+subprocess.run([sys.executable, str(ROOT / 'tools' / 'apply-mister-art.py')], check=True)

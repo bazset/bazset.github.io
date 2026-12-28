@@ -1,0 +1,481 @@
+{
+  "source_repositories": [
+    "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+    "libretro-thumbnails/mame2003-thumbnail-sources"
+  ],
+  "selection": "Title match first, then highest pixel count",
+  "matches": {
+    "1000 Miglia - Great 1000 Miles Rally": {
+      "file": "assets/workshop-marquees/1000migliagreat1000milesrally.webp",
+      "title": "Great 1000 Miles Rally",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/marquees/gtmr.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 498,
+      "match": "base title"
+    },
+    "Cosmos (CVS)": {
+      "file": "assets/workshop-marquees/cosmoscvs.webp",
+      "title": "Cosmos",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/marquees/cosmos.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 500,
+      "height": 120,
+      "match": "base title"
+    },
+    "Dark Warrior (CVS)": {
+      "file": "assets/workshop-marquees/darkwarriorcvs.webp",
+      "title": "Dark Warrior",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/marquees/darkwar.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 500,
+      "height": 117,
+      "match": "base title"
+    },
+    "Dazzler (CVS)": {
+      "file": "assets/workshop-marquees/dazzlercvs.webp",
+      "title": "Dazzler",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/marquees/dazzler.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 500,
+      "height": 121,
+      "match": "base title"
+    },
+    "Hunchback (CVS)": {
+      "file": "assets/workshop-marquees/hunchbackcvs.webp",
+      "title": "Hunchback",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/marquees/hunchbak.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 311,
+      "match": "base title"
+    },
+    "Radar Zone (CVS)": {
+      "file": "assets/workshop-marquees/radarzonecvs.webp",
+      "title": "Radar Zone",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/marquees/radarzon.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 500,
+      "height": 124,
+      "match": "base title"
+    },
+    "Superbike (CVS)": {
+      "file": "assets/workshop-marquees/superbikecvs.webp",
+      "title": "Superbike",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/marquees/superbik.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 306,
+      "match": "base title"
+    },
+    "Fantasy '95": {
+      "file": "assets/workshop-marquees/fantasy95.webp",
+      "title": "Fantasy '95",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Fantasy%20%2795.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 500,
+      "height": 163,
+      "match": "exact title"
+    },
+    "Gals Panic (Export, EXPRO-02 PCB)": {
+      "file": "assets/workshop-marquees/galspanicexportexpro02pcb.webp",
+      "title": "Gals Panic (set 1)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Gals%20Panic%20%28set%201%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 391,
+      "match": "base title"
+    },
+    "Gals Panic (Japan, EXPRO-02 PCB)": {
+      "file": "assets/workshop-marquees/galspanicjapanexpro02pcb.webp",
+      "title": "Gals Panic (set 1)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Gals%20Panic%20%28set%201%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 391,
+      "match": "base title"
+    },
+    "Gals Panic (Korea, EXPRO-02 PCB)": {
+      "file": "assets/workshop-marquees/galspanickoreaexpro02pcb.webp",
+      "title": "Gals Panic (set 1)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Gals%20Panic%20%28set%201%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 391,
+      "match": "base title"
+    },
+    "Gals Panic (Taiwan, EXPRO-02 PCB)": {
+      "file": "assets/workshop-marquees/galspanictaiwanexpro02pcb.webp",
+      "title": "Gals Panic (set 1)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Gals%20Panic%20%28set%201%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 391,
+      "match": "base title"
+    },
+    "Gals Panic (US, EXPRO-02 PCB)": {
+      "file": "assets/workshop-marquees/galspanicusexpro02pcb.webp",
+      "title": "Gals Panic (set 1)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Gals%20Panic%20%28set%201%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 391,
+      "match": "base title"
+    },
+    "Aqua Jack (World)": {
+      "file": "assets/workshop-marquees/aquajackworld.webp",
+      "title": "Aqua Jack (World)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Aqua%20Jack%20%28World%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 375,
+      "match": "exact title"
+    },
+    "B.Rap Boys (World)": {
+      "file": "assets/workshop-marquees/brapboysworld.webp",
+      "title": "B.Rap Boys (World)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/B.Rap%20Boys%20%28World%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 345,
+      "match": "exact title"
+    },
+    "Blood Warrior": {
+      "file": "assets/workshop-marquees/bloodwarrior.webp",
+      "title": "Blood Warrior",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Blood%20Warrior.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 500,
+      "height": 187,
+      "match": "exact title"
+    },
+    "Bomb Jack": {
+      "file": "assets/workshop-marquees/bombjack.webp",
+      "title": "Bomb Jack (set 1)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Bomb%20Jack%20%28set%201%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 431,
+      "match": "base title"
+    },
+    "Cadash (World)": {
+      "file": "assets/workshop-marquees/cadashworld.webp",
+      "title": "Cadash (World)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Cadash%20%28World%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 431,
+      "match": "exact title"
+    },
+    "Chack'n Pop": {
+      "file": "assets/workshop-marquees/chacknpop.webp",
+      "title": "Chack'n Pop",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Chack%27n%20Pop.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 500,
+      "height": 322,
+      "match": "exact title"
+    },
+    "Chase HQ (World)": {
+      "file": "assets/workshop-marquees/chasehqworld.webp",
+      "title": "Chase H.Q. (World)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Chase%20H.Q.%20%28World%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 366,
+      "match": "exact title"
+    },
+    "Choplifter (unprotected)": {
+      "file": "assets/workshop-marquees/choplifterunprotected.webp",
+      "title": "Choplifter (alternate)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Choplifter%20%28alternate%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 500,
+      "height": 147,
+      "match": "base title"
+    },
+    "Commando": {
+      "file": "assets/workshop-marquees/commando.webp",
+      "title": "Commando (Sega)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Commando%20%28Sega%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 500,
+      "height": 191,
+      "match": "base title"
+    },
+    "Continental Circus (World)": {
+      "file": "assets/workshop-marquees/continentalcircusworld.webp",
+      "title": "Continental Circus (World)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Continental%20Circus%20%28World%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 345,
+      "match": "exact title"
+    },
+    "Donkey Kong 3": {
+      "file": "assets/workshop-marquees/donkeykong3.webp",
+      "title": "Donkey Kong 3 (US)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Donkey%20Kong%203%20%28US%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 324,
+      "match": "base title"
+    },
+    "Donkey Kong Junior": {
+      "file": "assets/workshop-marquees/donkeykongjunior.webp",
+      "title": "Donkey Kong Junior (US)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Donkey%20Kong%20Junior%20%28US%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 324,
+      "match": "base title"
+    },
+    "Donkey Kong": {
+      "file": "assets/workshop-marquees/donkeykong.webp",
+      "title": "Donkey Kong (US set 1)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Donkey%20Kong%20%28US%20set%201%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 316,
+      "match": "curated title"
+    },
+    "Double Axle (US)": {
+      "file": "assets/workshop-marquees/doubleaxleus.webp",
+      "title": "Double Axle (US)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Double%20Axle%20%28US%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 344,
+      "match": "exact title"
+    },
+    "Dragon Gun (US)": {
+      "file": "assets/workshop-marquees/dragongunus.webp",
+      "title": "Dragon Gun (US)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Dragon%20Gun%20%28US%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 500,
+      "height": 278,
+      "match": "exact title"
+    },
+    "Knuckle Joe (set 1)": {
+      "file": "assets/workshop-marquees/knucklejoeset1.webp",
+      "title": "Knuckle Joe (set 1)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Knuckle%20Joe%20%28set%201%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 434,
+      "match": "exact title"
+    },
+    "Krull": {
+      "file": "assets/workshop-marquees/krull.webp",
+      "title": "Krull",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Krull.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 354,
+      "match": "exact title"
+    },
+    "Night Striker (World)": {
+      "file": "assets/workshop-marquees/nightstrikerworld.webp",
+      "title": "Night Striker (US)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Night%20Striker%20%28US%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 323,
+      "match": "base title"
+    },
+    "Operation Thunderbolt (World)": {
+      "file": "assets/workshop-marquees/operationthunderboltworld.webp",
+      "title": "Operation Thunderbolt (World)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Operation%20Thunderbolt%20%28World%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 273,
+      "match": "exact title"
+    },
+    "Pushman (American Sammy license)": {
+      "file": "assets/workshop-marquees/pushmanamericansammylicense.webp",
+      "title": "Pushman",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Pushman.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 500,
+      "height": 155,
+      "match": "base title"
+    },
+    "Scion": {
+      "file": "assets/workshop-marquees/scion.webp",
+      "title": "Scion (Cinematronics)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Scion%20%28Cinematronics%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 447,
+      "match": "base title"
+    },
+    "Shogun Warriors (World)": {
+      "file": "assets/workshop-marquees/shogunwarriorsworld.webp",
+      "title": "Shogun Warriors",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Shogun%20Warriors.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 500,
+      "height": 152,
+      "match": "base title"
+    },
+    "Space Gun (World)": {
+      "file": "assets/workshop-marquees/spacegunworld.webp",
+      "title": "Space Gun (World)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Space%20Gun%20%28World%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 500,
+      "height": 359,
+      "match": "exact title"
+    },
+    "Superman": {
+      "file": "assets/workshop-marquees/superman.webp",
+      "title": "Superman",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Superman.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 441,
+      "match": "exact title"
+    },
+    "Tee'd Off (World)": {
+      "file": "assets/workshop-marquees/teedoffworld.webp",
+      "title": "Tee'd Off (Japan)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Tee%27d%20Off%20%28Japan%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 447,
+      "match": "base title"
+    },
+    "Time Pilot '84": {
+      "file": "assets/workshop-marquees/timepilot84.webp",
+      "title": "Time Pilot '84 (set 1)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Time%20Pilot%20%2784%20%28set%201%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 311,
+      "match": "base title"
+    },
+    "Toki (World)": {
+      "file": "assets/workshop-marquees/tokiworld.webp",
+      "title": "Toki (World set 1)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Toki%20%28World%20set%201%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 455,
+      "match": "base title"
+    },
+    "Turtle Ship (North America)": {
+      "file": "assets/workshop-marquees/turtleshipnorthamerica.webp",
+      "title": "Turtle Ship",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Turtle%20Ship.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 1200,
+      "height": 398,
+      "match": "base title"
+    },
+    "Wiz": {
+      "file": "assets/workshop-marquees/wiz.webp",
+      "title": "Wiz",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Wiz.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 500,
+      "height": 189,
+      "match": "exact title"
+    },
+    "Wonder Boy (World English, 315-5177)": {
+      "file": "assets/workshop-marquees/wonderboyworldenglish3155177.webp",
+      "title": "Wonder Boy (not encrypted)",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Wonder%20Boy%20%28not%20encrypted%29.png",
+      "repository": "libretro-thumbnails/mame2003-plus-thumbnail-sources",
+      "width": 500,
+      "height": 180,
+      "match": "base title"
+    }
+  },
+  "missing": [
+    "Digger (CVS)",
+    "Gold Bug (CVS)",
+    "Heart Attack (CVS)",
+    "Hero (CVS)",
+    "Hunchback Olympic (CVS)",
+    "Logger (CVS)",
+    "Raiders (CVS)",
+    "Space Fortress (CVS)",
+    "Video Eight Ball (CVS)",
+    "Wall Street (CVS)",
+    "Fantasia (940307 PCB)",
+    "Fantasia (940429 PCB, set 1)",
+    "Fantasia (940429 PCB, set 2)",
+    "Fantasia (940803 PCB)",
+    "Fantasia II (1998)",
+    "Fantasia II (Explicit)",
+    "Fantasia II (Less Explicit)",
+    "Gals Hustler (set 1)",
+    "Gals Hustler (set 2)",
+    "Hot Night",
+    "Miss Mister World '96 (Nude)",
+    "Miss World '96 (Nude) (C-3000A PCB, set 1)",
+    "Miss World '96 (Nude) (C-3000A PCB, set 2)",
+    "Miss World '96 (Nude) (C-3000A PCB, set 3)",
+    "Miss World '96 (Nude) (C-3000B PCB)",
+    "Miss World 2002 (Daigom license)",
+    "Miss World 2002",
+    "New Fantasia (1994 copyright)",
+    "New Fantasia (1995 copyright)",
+    "Pocket Gals V.I.P (set 1)",
+    "Pocket Gals V.I.P (set 2)",
+    "Super Miss World",
+    "Super Model II",
+    "Super Model",
+    "WOW New Fantasia (Explicit)",
+    "WOW New Fantasia",
+    "Zip & Zap (Explicit)",
+    "Zip & Zap (Less Explicit)",
+    "Agress - Missile Daisenryaku (Japan)",
+    "Asuka & Asuka (World)",
+    "B.Rap Boys Special (World, newer)",
+    "Birdie Try (Japan, revision 2, revision 1 MCU)",
+    "Bonk's Adventure (World)",
+    "Bonze Adventure (World)",
+    "Bouncing Balls (Comad, 1991)",
+    "Buccaneers (set 1)",
+    "Buggy Boy Junior",
+    "Diamond Run",
+    "Diver Boy",
+    "Enforce (World)",
+    "Galmedes (Japan)",
+    "Gals Panic II (English)",
+    "Gals Panic II - Quiz Version",
+    "Gals Panic II - Special Edition",
+    "Gigandes (World)",
+    "Juezhan Tianhuang",
+    "Kung-Fu Taikun",
+    "Locked n Loaded (US)",
+    "Maze of Flott (Japan)",
+    "Meikyu Jima (Japan)",
+    "Mille Miglia 2",
+    "Mug Smashers",
+    "Mustache Boy (Japan)",
+    "Ordyne (Japan, English Version)",
+    "Pack'n Bang Bang",
+    "Plump Pop (Japan)",
+    "Power Wheels (Japan)",
+    "Rainbow Islands (World, rev 2, set 1)",
+    "Rainbow Islands - Extra Version",
+    "Reaktor",
+    "Round Up 5 - Super Delta Force",
+    "Sauro (Tecfri 1987)",
+    "SCI (World)",
+    "Stinger",
+    "The Berlin Wall (World)",
+    "The Masters of Kin",
+    "Twin Hawk (US)",
+    "TX-1",
+    "U.N. Defense Force - Earth Joker (US-Japan, set 1)",
+    "UFO Senshi Yohko Chan (B13 EXPERIMENTAL)",
+    "Volfied (World, rev 1)",
+    "Wonder Boy in Monster Land (English VC Decrypted)"
+  ],
+  "failures": []
+}
