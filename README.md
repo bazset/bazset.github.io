@@ -14,7 +14,7 @@ The gallery is generated from the public OpenFPGA catalogue and its What’s New
 
 ## Pocket Manager
 
-Every released Pocket card and core page promotes BAZSET Pocket Manager automatically (`easyInstall` in `core-view.js`). It links to the Pocket Manager page, not a version, so new versions need no change here.
+Every released Pocket card and core page promotes BAZSET Pocket Manager automatically (`easyInstall` in `core-view.js`). It links to the Patreon explainer post and to the Pocket Manager download page, not a version, so new versions need no change here.
 
 ## Publishing
 

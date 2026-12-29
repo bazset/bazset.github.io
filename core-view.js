@@ -10,6 +10,7 @@
   const MISTER_RAW = 'https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/main/';
   const INSTALL = 'https://www.patreon.com/collection/2562106';
   const MANAGER = POCKET_SITE + 'pocket-manager/';
+  const MANAGER_GUIDE = 'https://www.patreon.com/bazset/posts/analogue-pocket-178256047?collection=2562106';
   const main = document.querySelector('main.workshop');
   const pageTitle = document.title;
   const entries = new Map();
@@ -502,7 +503,7 @@
         el('li', {}, 'Download Pocket Manager, extract it and run it on your PC.'),
         el('li', {}, 'Choose your Pocket SD card and the folder with your own MAME ROM ZIPs.'),
         el('li', {}, `Select ${entry.name} and click `, el('strong', {}, 'Install / update selected'), '.')),
-      el('div', { class: 'cv-actions' }, button(MANAGER, 'Get Pocket Manager (free) ↗', 'primary')),
+      el('div', { class: 'cv-actions' }, button(MANAGER, 'Get Pocket Manager (free) ↗', 'primary'), button(MANAGER_GUIDE, 'How it works · Patreon ↗')),
       el('p', { class: 'cv-note' }, 'Game ROMs are not included. Back up your SD card first. Prefer to do it by hand? Use the core download above and the setup guide below.')),
     el('img', { src: 'assets/pocket-manager.webp', width: '1210', height: '790', loading: 'lazy', alt: 'Pocket Manager showing the BAZSET arcade collection and the Install / update selected button' }));
 
