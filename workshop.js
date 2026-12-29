@@ -10,8 +10,8 @@ function updateGallery() {
   const query = search.value.trim().toLowerCase();
   const direction = order.value === 'oldest' ? 1 : -1;
   const sorted = [...cards].sort((a, b) => {
-    const first = a.dataset.postDate || '';
-    const second = b.dataset.postDate || '';
+    const first = a.dataset.releaseDate || a.dataset.postDate || '';
+    const second = b.dataset.releaseDate || b.dataset.postDate || '';
     if (Boolean(first) !== Boolean(second)) return first ? -1 : 1;
     return (first.localeCompare(second) * direction)
       || a.dataset.name.localeCompare(b.dataset.name);

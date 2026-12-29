@@ -57,3 +57,4 @@ print(f'Added {len(cards)} public MiSTer game definitions.')
 
 subprocess.run([sys.executable, str(ROOT / 'tools' / 'apply-patreon-dates.py')], check=True)
 subprocess.run([sys.executable, str(ROOT / 'tools' / 'apply-mister-art.py')], check=True)
+subprocess.run([sys.executable, str(ROOT / 'tools' / 'apply-release-dates.py')], check=True)

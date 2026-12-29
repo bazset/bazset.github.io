@@ -1,0 +1,741 @@
+{
+ "description": "First public release and last update of each Workshop card. \"released\" is locked and must never change; it comes from the earlier of the Patreon post and the first public GitHub release (experimental previews excluded for released cores). \"updated\" is the last change to the core, game files or artwork.",
+ "cards": {
+  "asuka_and_asuka": {
+   "released": "2026-12-11",
+   "updated": "2026-12-29"
+  },
+  "b_rap_boys": {
+   "released": "2026-12-10",
+   "updated": "2026-12-17"
+  },
+  "blood_warrior": {
+   "released": "2026-12-10",
+   "updated": "2026-12-29"
+  },
+  "bonks_adventure": {
+   "released": "2026-12-11",
+   "updated": "2026-12-12"
+  },
+  "bonze_adventure": {
+   "released": "2026-12-10",
+   "updated": "2026-12-29"
+  },
+  "capcom6809": {
+   "released": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  "chack_n_pop": {
+   "released": "2026-12-06",
+   "updated": "2026-12-12"
+  },
+  "chase_hq": {
+   "released": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  "cps3": {
+   "released": "2026-12-23",
+   "updated": "2026-12-29"
+  },
+  "diamond_run": {
+   "released": "2026-12-13",
+   "updated": "2026-12-19"
+  },
+  "diver_boy": {
+   "released": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  "dooyong_arcade": {
+   "released": "2026-12-12",
+   "updated": "2026-12-19"
+  },
+  "dragon_gun": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "dyger": {
+   "released": "2026-12-13",
+   "updated": "2026-12-19"
+  },
+  "fantasia": {
+   "released": "2026-12-20",
+   "updated": "2026-12-29"
+  },
+  "galaxian_hardware": {
+   "released": "2026-12-13",
+   "updated": "2026-12-29"
+  },
+  "gals_panic_ii": {
+   "released": "2026-12-25",
+   "updated": "2026-12-29"
+  },
+  "gorf": {
+   "released": "2026-12-11",
+   "updated": "2026-12-12"
+  },
+  "great_1000_miles_rally_2": {
+   "released": "2026-12-12",
+   "updated": "2026-12-29"
+  },
+  "irem_m62": {
+   "released": "2026-12-12",
+   "updated": "2026-12-19"
+  },
+  "iremm72": {
+   "released": "2026-12-25",
+   "updated": "2026-12-29"
+  },
+  "iremm75": {
+   "released": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  "krull": {
+   "released": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  "kyugo_arcade_collection": {
+   "released": "2026-12-15",
+   "updated": "2026-12-19"
+  },
+  "locked_n_loaded": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mach_breakers": {
+   "released": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  "meikyu_jima": {
+   "released": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  "mr_do": {
+   "released": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  "mr_do_castle_family": {
+   "released": "2026-12-12",
+   "updated": "2026-12-19"
+  },
+  "mug_smashers": {
+   "released": "2026-12-10",
+   "updated": "2026-12-12"
+  },
+  "mysterious_stones": {
+   "released": "2026-12-12",
+   "updated": "2026-12-19"
+  },
+  "namcosystem1": {
+   "released": "2026-12-25",
+   "updated": "2026-12-29"
+  },
+  "nintendo_8080": {
+   "released": "2026-12-12",
+   "updated": "2026-12-19"
+  },
+  "nintendovs": {
+   "released": "2026-12-25",
+   "updated": "2026-12-29"
+  },
+  "pack_n_bang_bang": {
+   "released": "2026-12-09",
+   "updated": "2026-12-12"
+  },
+  "primal_rage_ii": {
+   "released": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  "puckman_multi": {
+   "released": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  "qix": {
+   "released": "2026-12-15",
+   "updated": "2026-12-15"
+  },
+  "sega_system_16": {
+   "released": "2026-12-25",
+   "updated": "2026-12-29"
+  },
+  "sega_system_1_2": {
+   "released": "2026-12-11",
+   "updated": "2026-12-19"
+  },
+  "sega_system_e": {
+   "released": "2026-12-12",
+   "updated": "2026-12-19"
+  },
+  "seicross": {
+   "released": "2026-12-12",
+   "updated": "2026-12-19"
+  },
+  "seta_68k": {
+   "released": "2026-12-15",
+   "updated": "2026-12-19"
+  },
+  "solomons_key": {
+   "released": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  "space_gun": {
+   "released": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  "sunsoft_arcade_collection": {
+   "released": "2026-12-12",
+   "updated": "2026-12-19"
+  },
+  "taito_f2": {
+   "released": "2026-12-13",
+   "updated": "2026-12-19"
+  },
+  "taito_l_system": {
+   "released": "2026-12-12",
+   "updated": "2026-12-19"
+  },
+  "technos6502": {
+   "released": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  "technos6809": {
+   "released": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  "technos68k": {
+   "released": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  "the_berlin_wall": {
+   "released": "2026-12-11",
+   "updated": "2026-12-12"
+  },
+  "the_outfoxies": {
+   "released": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  "toaplan68k": {
+   "released": "2026-12-25",
+   "updated": "2026-12-29"
+  },
+  "toki": {
+   "released": "2026-12-10",
+   "updated": "2026-12-12"
+  },
+  "turtle_ship": {
+   "released": "2026-12-06",
+   "updated": "2026-12-29"
+  },
+  "upl_arcade_collection": {
+   "released": "2026-12-13",
+   "updated": "2026-12-19"
+  },
+  "wizard_of_wor": {
+   "released": "2026-12-13",
+   "updated": "2026-12-13"
+  },
+  "zero_team_usa": {
+   "released": "2026-12-15",
+   "updated": "2026-12-15"
+  },
+  "mister:1000 Miglia - Great 1000 Miles Rally": {
+   "released": "2026-10-21",
+   "updated": "2026-10-21"
+  },
+  "mister:Cosmos (CVS)": {
+   "released": "2026-10-30",
+   "updated": "2026-11-02"
+  },
+  "mister:Dark Warrior (CVS)": {
+   "released": "2026-10-30",
+   "updated": "2026-11-02"
+  },
+  "mister:Dazzler (CVS)": {
+   "released": "2026-10-30",
+   "updated": "2026-11-02"
+  },
+  "mister:Digger (CVS)": {
+   "released": "2026-10-30",
+   "updated": "2026-11-02"
+  },
+  "mister:Gold Bug (CVS)": {
+   "released": "2026-10-30",
+   "updated": "2026-11-02"
+  },
+  "mister:Heart Attack (CVS)": {
+   "released": "2026-10-30",
+   "updated": "2026-11-02"
+  },
+  "mister:Hero (CVS)": {
+   "released": "2026-10-30",
+   "updated": "2026-11-02"
+  },
+  "mister:Hunchback (CVS)": {
+   "released": "2026-10-30",
+   "updated": "2026-11-02"
+  },
+  "mister:Hunchback Olympic (CVS)": {
+   "released": "2026-10-30",
+   "updated": "2026-11-02"
+  },
+  "mister:Logger (CVS)": {
+   "released": "2026-10-30",
+   "updated": "2026-11-02"
+  },
+  "mister:Radar Zone (CVS)": {
+   "released": "2026-10-30",
+   "updated": "2026-11-02"
+  },
+  "mister:Raiders (CVS)": {
+   "released": "2026-10-30",
+   "updated": "2026-11-02"
+  },
+  "mister:Space Fortress (CVS)": {
+   "released": "2026-10-30",
+   "updated": "2026-11-02"
+  },
+  "mister:Superbike (CVS)": {
+   "released": "2026-10-30",
+   "updated": "2026-11-02"
+  },
+  "mister:Video Eight Ball (CVS)": {
+   "released": "2026-10-30",
+   "updated": "2026-11-02"
+  },
+  "mister:Wall Street (CVS)": {
+   "released": "2026-10-30",
+   "updated": "2026-11-02"
+  },
+  "mister:Fantasia (940307 PCB)": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Fantasia (940429 PCB, set 1)": {
+   "released": "2026-10-03",
+   "updated": "2026-12-16"
+  },
+  "mister:Fantasia (940429 PCB, set 2)": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Fantasia (940803 PCB)": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Fantasia II (1998)": {
+   "released": "2026-10-03",
+   "updated": "2026-12-16"
+  },
+  "mister:Fantasia II (Explicit)": {
+   "released": "2026-10-03",
+   "updated": "2026-12-16"
+  },
+  "mister:Fantasia II (Less Explicit)": {
+   "released": "2026-10-03",
+   "updated": "2026-12-16"
+  },
+  "mister:Fantasy '95": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Gals Hustler (set 1)": {
+   "released": "2026-10-03",
+   "updated": "2026-12-16"
+  },
+  "mister:Gals Hustler (set 2)": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Gals Panic (Export, EXPRO-02 PCB)": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Gals Panic (Japan, EXPRO-02 PCB)": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Gals Panic (Korea, EXPRO-02 PCB)": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Gals Panic (Taiwan, EXPRO-02 PCB)": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Gals Panic (US, EXPRO-02 PCB)": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Hot Night": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Miss Mister World '96 (Nude)": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Miss World '96 (Nude) (C-3000A PCB, set 1)": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Miss World '96 (Nude) (C-3000A PCB, set 2)": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Miss World '96 (Nude) (C-3000A PCB, set 3)": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Miss World '96 (Nude) (C-3000B PCB)": {
+   "released": "2026-10-03",
+   "updated": "2026-12-16"
+  },
+  "mister:Miss World 2002 (Daigom license)": {
+   "released": "2026-10-03",
+   "updated": "2026-12-16"
+  },
+  "mister:Miss World 2002": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:New Fantasia (1994 copyright)": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:New Fantasia (1995 copyright)": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Pocket Gals V.I.P (set 1)": {
+   "released": "2026-10-03",
+   "updated": "2026-12-16"
+  },
+  "mister:Pocket Gals V.I.P (set 2)": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Super Miss World": {
+   "released": "2026-10-03",
+   "updated": "2026-12-16"
+  },
+  "mister:Super Model II": {
+   "released": "2026-10-03",
+   "updated": "2026-12-16"
+  },
+  "mister:Super Model": {
+   "released": "2026-10-03",
+   "updated": "2026-12-16"
+  },
+  "mister:WOW New Fantasia (Explicit)": {
+   "released": "2026-10-03",
+   "updated": "2026-12-16"
+  },
+  "mister:WOW New Fantasia": {
+   "released": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "mister:Zip & Zap (Explicit)": {
+   "released": "2026-10-03",
+   "updated": "2026-12-16"
+  },
+  "mister:Zip & Zap (Less Explicit)": {
+   "released": "2026-10-03",
+   "updated": "2026-12-16"
+  },
+  "mister:Agress - Missile Daisenryaku (Japan)": {
+   "released": "2026-10-26",
+   "updated": "2026-10-26"
+  },
+  "mister:Aqua Jack (World)": {
+   "released": "2026-10-18",
+   "updated": "2026-10-18"
+  },
+  "mister:Asuka & Asuka (World)": {
+   "released": "2026-09-19",
+   "updated": "2026-10-04"
+  },
+  "mister:B.Rap Boys (World)": {
+   "released": "2026-10-06",
+   "updated": "2026-10-06"
+  },
+  "mister:B.Rap Boys Special (World, newer)": {
+   "released": "2026-10-28",
+   "updated": "2026-10-28"
+  },
+  "mister:Birdie Try (Japan, revision 2, revision 1 MCU)": {
+   "released": "2026-10-17",
+   "updated": "2026-10-17"
+  },
+  "mister:Blood Warrior": {
+   "released": "2026-10-11",
+   "updated": "2026-10-21"
+  },
+  "mister:Bomb Jack": {
+   "released": "2026-11-03",
+   "updated": "2026-11-03"
+  },
+  "mister:Bonk's Adventure (World)": {
+   "released": "2026-10-09",
+   "updated": "2026-10-21"
+  },
+  "mister:Bonze Adventure (World)": {
+   "released": "2026-09-20",
+   "updated": "2026-10-04"
+  },
+  "mister:Bouncing Balls (Comad, 1991)": {
+   "released": "2026-10-22",
+   "updated": "2026-10-22"
+  },
+  "mister:Buccaneers (set 1)": {
+   "released": "2026-10-29",
+   "updated": "2026-10-29"
+  },
+  "mister:Buggy Boy Junior": {
+   "released": "2026-11-10",
+   "updated": "2026-11-11"
+  },
+  "mister:Cadash (World)": {
+   "released": "2026-10-03",
+   "updated": "2026-10-04"
+  },
+  "mister:Chack'n Pop": {
+   "released": "2026-10-27",
+   "updated": "2026-10-28"
+  },
+  "mister:Chase HQ (World)": {
+   "released": "2026-10-01",
+   "updated": "2026-10-06"
+  },
+  "mister:Choplifter (unprotected)": {
+   "released": "2026-10-17",
+   "updated": "2026-10-18"
+  },
+  "mister:Commando": {
+   "released": "2026-11-03",
+   "updated": "2026-11-21"
+  },
+  "mister:Continental Circus (World)": {
+   "released": "2026-10-09",
+   "updated": "2026-10-09"
+  },
+  "mister:Diamond Run": {
+   "released": "2026-10-24",
+   "updated": "2026-10-24"
+  },
+  "mister:Diver Boy": {
+   "released": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  "mister:Donkey Kong 3": {
+   "released": "2026-11-02",
+   "updated": "2026-11-04"
+  },
+  "mister:Donkey Kong Junior": {
+   "released": "2026-11-02",
+   "updated": "2026-11-02"
+  },
+  "mister:Donkey Kong": {
+   "released": "2026-11-02",
+   "updated": "2026-11-02"
+  },
+  "mister:Double Axle (US)": {
+   "released": "2026-11-20",
+   "updated": "2026-11-27"
+  },
+  "mister:Dragon Gun (US)": {
+   "released": "2026-12-04",
+   "updated": "2026-12-09"
+  },
+  "mister:Enforce (World)": {
+   "released": "2026-11-21",
+   "updated": "2026-11-27"
+  },
+  "mister:Galmedes (Japan)": {
+   "released": "2026-10-03",
+   "updated": "2026-10-04"
+  },
+  "mister:Gals Panic II (English)": {
+   "released": "2026-11-30",
+   "updated": "2026-11-30"
+  },
+  "mister:Gals Panic II - Quiz Version": {
+   "released": "2026-11-30",
+   "updated": "2026-11-30"
+  },
+  "mister:Gals Panic II - Special Edition": {
+   "released": "2026-11-30",
+   "updated": "2026-11-30"
+  },
+  "mister:Gigandes (World)": {
+   "released": "2026-09-05",
+   "updated": "2026-10-04"
+  },
+  "mister:Juezhan Tianhuang": {
+   "released": "2026-10-13",
+   "updated": "2026-10-19"
+  },
+  "mister:Knuckle Joe (set 1)": {
+   "released": "2026-10-27",
+   "updated": "2026-10-29"
+  },
+  "mister:Krull": {
+   "released": "2026-09-10",
+   "updated": "2026-10-04"
+  },
+  "mister:Kung-Fu Taikun": {
+   "released": "2026-10-29",
+   "updated": "2026-10-29"
+  },
+  "mister:Locked n Loaded (US)": {
+   "released": "2026-12-08",
+   "updated": "2026-12-08"
+  },
+  "mister:Maze of Flott (Japan)": {
+   "released": "2026-10-03",
+   "updated": "2026-10-04"
+  },
+  "mister:Meikyu Jima (Japan)": {
+   "released": "2026-10-12",
+   "updated": "2026-11-09"
+  },
+  "mister:Mille Miglia 2": {
+   "released": "2026-10-24",
+   "updated": "2026-10-24"
+  },
+  "mister:Mug Smashers": {
+   "released": "2026-12-10",
+   "updated": "2026-12-11"
+  },
+  "mister:Mustache Boy (Japan)": {
+   "released": "2026-11-01",
+   "updated": "2026-11-01"
+  },
+  "mister:Night Striker (World)": {
+   "released": "2026-10-05",
+   "updated": "2026-10-05"
+  },
+  "mister:Operation Thunderbolt (World)": {
+   "released": "2026-11-21",
+   "updated": "2026-11-21"
+  },
+  "mister:Ordyne (Japan, English Version)": {
+   "released": "2026-10-03",
+   "updated": "2026-10-04"
+  },
+  "mister:Pack'n Bang Bang": {
+   "released": "2026-12-09",
+   "updated": "2026-12-09"
+  },
+  "mister:Plump Pop (Japan)": {
+   "released": "2026-10-25",
+   "updated": "2026-10-26"
+  },
+  "mister:Power Wheels (Japan)": {
+   "released": "2026-11-20",
+   "updated": "2026-11-27"
+  },
+  "mister:Pushman (American Sammy license)": {
+   "released": "2026-10-21",
+   "updated": "2026-12-13"
+  },
+  "mister:Rainbow Islands (World, rev 2, set 1)": {
+   "released": "2026-09-16",
+   "updated": "2026-11-24"
+  },
+  "mister:Rainbow Islands - Extra Version": {
+   "released": "2026-10-07",
+   "updated": "2026-11-24"
+  },
+  "mister:Reaktor": {
+   "released": "2026-10-20",
+   "updated": "2026-10-21"
+  },
+  "mister:Round Up 5 - Super Delta Force": {
+   "released": "2026-11-05",
+   "updated": "2026-11-05"
+  },
+  "mister:Sauro (Tecfri 1987)": {
+   "released": "2026-10-25",
+   "updated": "2026-10-29"
+  },
+  "mister:SCI (World)": {
+   "released": "2026-10-07",
+   "updated": "2026-10-07"
+  },
+  "mister:Scion": {
+   "released": "2026-10-30",
+   "updated": "2026-10-30"
+  },
+  "mister:Shogun Warriors (World)": {
+   "released": "2026-10-10",
+   "updated": "2026-10-10"
+  },
+  "mister:Space Gun (World)": {
+   "released": "2026-11-24",
+   "updated": "2026-11-24"
+  },
+  "mister:Stinger": {
+   "released": "2026-10-30",
+   "updated": "2026-10-30"
+  },
+  "mister:Superman": {
+   "released": "2026-10-03",
+   "updated": "2026-10-04"
+  },
+  "mister:Tee'd Off (World)": {
+   "released": "2026-10-25",
+   "updated": "2026-10-25"
+  },
+  "mister:The Berlin Wall (World)": {
+   "released": "2026-11-02",
+   "updated": "2026-11-02"
+  },
+  "mister:The Masters of Kin": {
+   "released": "2026-10-25",
+   "updated": "2026-10-26"
+  },
+  "mister:Time Pilot '84": {
+   "released": "2026-11-03",
+   "updated": "2026-11-03"
+  },
+  "mister:Toki (World)": {
+   "released": "2026-12-17",
+   "updated": "2026-12-18"
+  },
+  "mister:Turtle Ship (North America)": {
+   "released": "2026-10-18",
+   "updated": "2026-10-18"
+  },
+  "mister:Twin Hawk (US)": {
+   "released": "2026-10-10",
+   "updated": "2026-10-10"
+  },
+  "mister:TX-1": {
+   "released": "2026-11-13",
+   "updated": "2026-11-14"
+  },
+  "mister:U.N. Defense Force - Earth Joker (US-Japan, set 1)": {
+   "released": "2026-10-03",
+   "updated": "2026-10-04"
+  },
+  "mister:UFO Senshi Yohko Chan (B13 EXPERIMENTAL)": {
+   "released": "2026-10-17",
+   "updated": "2026-10-18"
+  },
+  "mister:Volfied (World, rev 1)": {
+   "released": "2026-09-16",
+   "updated": "2026-10-04"
+  },
+  "mister:Wiz": {
+   "released": "2026-10-29",
+   "updated": "2026-10-29"
+  },
+  "mister:Wonder Boy (World English, 315-5177)": {
+   "released": "2026-10-17",
+   "updated": "2026-10-18"
+  },
+  "mister:Wonder Boy in Monster Land (English VC Decrypted)": {
+   "released": "2026-10-17",
+   "updated": "2026-10-18"
+  }
+ }
+}
