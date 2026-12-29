@@ -9,6 +9,7 @@
   const MISTER = 'https://github.com/bazset/MiSTer_BAZSET';
   const MISTER_RAW = 'https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/main/';
   const INSTALL = 'https://www.patreon.com/collection/2562106';
+  const MANAGER = POCKET_SITE + 'pocket-manager/';
   const main = document.querySelector('main.workshop');
   const pageTitle = document.title;
   const entries = new Map();
@@ -64,6 +65,8 @@
       version: squash(card.querySelector('.gallery-meta > span')?.textContent)
     });
     title.replaceChildren(el('a', { href: route, class: 'card-open' }, ...title.childNodes));
+    if (pocket && card.dataset.type === 'released') card.querySelector('.install-link')?.before(
+      el('a', { class: 'install-link manager-link', href: MANAGER }, 'Easy install · Pocket Manager ↗'));
     link.replaceWith(el('span', { class: 'card-more', 'aria-hidden': 'true' }, 'Explore →'));
   }
 
@@ -489,13 +492,28 @@
     return at < 0 ? [] : [shown[at - 1], shown[at + 1]];
   }
 
+  // Released Pocket cores can all be installed with BAZSET Pocket Manager.
+  const easyInstall = entry => el('section', { class: 'pm-panel', 'aria-labelledby': 'pm-title' },
+    el('div', {},
+      el('p', { class: 'eyebrow' }, 'THE EASY WAY'),
+      el('h2', { id: 'pm-title' }, 'Install it with Pocket Manager'),
+      el('p', {}, `The free BAZSET Pocket Manager for Windows puts ${entry.name} on your Pocket's SD card for you. It also converts your own game files and updates your BAZSET cores when new versions come out.`),
+      el('ol', {},
+        el('li', {}, 'Download Pocket Manager, extract it and run it on your PC.'),
+        el('li', {}, 'Choose your Pocket SD card and the folder with your own MAME ROM ZIPs.'),
+        el('li', {}, `Select ${entry.name} and click `, el('strong', {}, 'Install / update selected'), '.')),
+      el('div', { class: 'cv-actions' }, button(MANAGER, 'Get Pocket Manager (free) ↗', 'primary')),
+      el('p', { class: 'cv-note' }, 'Game ROMs are not included. Back up your SD card first. Prefer to do it by hand? Use the core download above and the setup guide below.')),
+    el('img', { src: 'assets/pocket-manager.webp', width: '1210', height: '790', loading: 'lazy', alt: 'Pocket Manager showing the BAZSET arcade collection and the Install / update selected button' }));
+
   async function open(entry) {
     const mine = ++ticket;
     spy?.disconnect();
     const [before, after] = neighbours(entry);
     const facts = el('dl', { class: 'cv-facts' }, ...entry.dates.map(([label, value]) => fact(label, value)), fact('Version', entry.version));
     const github = button(entry.source, 'View on GitHub ↗');
-    const actions = el('div', { class: 'cv-actions' }, github, button(INSTALL, 'Install guides ↗'));
+    const easy = entry.pocket && entry.card.dataset.type === 'released';
+    const actions = el('div', { class: 'cv-actions' }, easy && el('a', { class: 'primary cv-button cv-easy', href: '#pm-title', 'data-jump': 'pm-title' }, 'Easy install with Pocket Manager ↓'), github, button(INSTALL, 'Install guides ↗'));
     const toc = el('nav', { class: 'cv-toc', 'aria-label': 'On this page' });
     const body = el('div', { class: 'cv-body' }, el('p', { class: 'cv-loading', role: 'status' }, 'Loading the full guide from GitHub…'));
     const heading = el('h1', { tabindex: '-1' }, entry.name);
@@ -505,6 +523,7 @@
       el('header', { class: 'cv-hero' },
         entry.art && el('div', { class: `cv-art${entry.pocket ? '' : ' is-mister'}` }, el('img', { src: entry.art, alt: `${entry.name} marquee` })),
         el('div', { class: 'cv-head' }, el('p', { class: 'tag' }, entry.status), heading, entry.desc && el('p', { class: 'cv-desc' }, entry.desc), actions, facts)),
+      easy ? easyInstall(entry) : '',
       el('div', { class: 'cv-layout' }, toc, body));
     listParts.forEach(n => { n.hidden = true; });
     host.hidden = false;

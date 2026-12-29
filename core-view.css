@@ -100,3 +100,17 @@
 }
 @media(max-width:600px){.cv-actions .cv-button{flex:1 1 100%;justify-content:center}.cv-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.gallery-card .gallery-art img{transition:none}.gallery-card:hover .gallery-art img{transform:none}}
+
+/* Pocket Manager */
+.pm-panel{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,36px);align-items:center;margin-top:28px;padding:clamp(20px,3vw,34px);border:1px solid var(--gold);border-radius:14px;background:var(--card)}
+.pm-panel h2{font-size:clamp(26px,3.2vw,38px)}
+.pm-panel p:not(.eyebrow){color:var(--muted);line-height:1.6;margin-top:12px}
+.pm-panel ol{margin:16px 0 0;padding-left:22px;line-height:1.6}
+.pm-panel li{margin-bottom:6px}
+.pm-panel li::marker{color:var(--gold);font-weight:700}
+.pm-panel img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
+.pm-panel .primary{display:inline-flex}
+.gallery-card .manager-link{color:var(--gold)!important;font-weight:700;padding-bottom:6px}
+@media(max-width:800px){.pm-panel{grid-template-columns:minmax(0,1fr)}}
+.cv-easy{order:-1}
+#pm-title{scroll-margin-top:60px}
