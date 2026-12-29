@@ -20,7 +20,7 @@ function updateGallery() {
   sorted.forEach(card => {
     const matches = (platform.value === 'all' || card.dataset.platform === platform.value)
       && (selected === 'all' || card.dataset.type === selected)
-      && card.dataset.name.toLowerCase().includes(query);
+      && `${card.dataset.name} ${card.querySelector('.gallery-body > p:not(.tag)')?.textContent || ''}`.toLowerCase().includes(query);
     card.hidden = !matches;
     card.classList.toggle('is-featured', matches && visible === 0);
     if (matches) visible++;

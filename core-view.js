@@ -331,7 +331,7 @@
   // ---------- MiSTer ----------
   // MiSTer games with a single-game Pocket guide under a different name, then games inside a Pocket multicore.
   const SAME = { chasehq: 'chase_hq', asukaandasuka: 'asuka_and_asuka', millemiglia2: 'great_1000_miles_rally_2', galspaniciiquizversion: 'gals_panic_ii', galspaniciispecialedition: 'gals_panic_ii', brapboysspecial: 'b_rap_boys' };
-  const WITHIN = [[/_EXPRO02\//, 'fantasia'], [/Agress/, 'technos68k'], [/Buccaneers/, 'iremm75'], [/Wonder Boy|Choplifter|Yohko/, 'sega_system_1_2'], [/Galmedes|Earth Joker|Maze of Flott/, 'asuka_and_asuka']];
+  const WITHIN = [[/_EXPRO02(\/|$)/, 'fantasia'], [/Agress/, 'technos68k'], [/Buccaneers/, 'iremm75'], [/Wonder Boy|Choplifter|Yohko/, 'sega_system_1_2'], [/Galmedes|Earth Joker|Maze of Flott/, 'asuka_and_asuka']];
 
   function pocketTwin(entry) {
     const key = bare(entry.name);
@@ -374,7 +374,28 @@
     return rows;
   }
 
+  // A multicore card links to a folder of MRAs instead of a single one.
+  async function misterCollection(entry, view) {
+    const folder = decodeURIComponent(new URL(entry.source).pathname.split('/tree/main/')[1]) + '/';
+    const games = (await grab('tools/mister-game-definitions.json', 'json')).entries.filter(d => d.path.startsWith(folder));
+    if (!games.length) throw new Error('No games listed for ' + folder);
+    const { twin } = pocketTwin(entry);
+    const rbf = games[0].rbf;
+    view.facts.append(fact('Core', rbf), fact('Includes', `${games.length} sets`));
+    view.actions.prepend(button(entry.source, 'Get the MRAs ↗', 'primary'), button(`${MISTER}/tree/main/_Arcade/cores`, 'Core files (RBF) ↗'));
+    return [
+      panel('about', 'About', el('p', {}, entry.desc), twin && el('p', {}, 'This multicore is also on Analogue Pocket: ', el('a', { href: twin.route }, twin.name + ' →'))),
+      panel('games', 'Games', el('ul', {}, games.map(g => el('li', {}, el('a', { href: `${MISTER}/blob/main/${g.path.split('/').map(encodeURIComponent).join('/')}`, target: '_blank', rel: 'noopener' }, g.name))))),
+      panel('setup', 'Setup', el('ol', {},
+        el('li', {}, 'Put the MRA files you want in ', el('code', {}, '_Arcade'), ' on your MiSTer SD card.'),
+        el('li', {}, 'Put the core file ', el('code', {}, rbf + '.rbf'), ' in ', el('code', {}, '_Arcade/cores'), '. The file name may end with a date.'),
+        el('li', {}, 'Put your own ROM sets in ', el('code', {}, 'games/mame'), '.')),
+        el('p', { class: 'cv-note' }, 'No game ROMs are provided. ', el('a', { href: INSTALL, target: '_blank', rel: 'noopener' }, 'Full install guides on Patreon ↗')))
+    ];
+  }
+
   async function misterPage(entry, view) {
+    if (entry.source.includes('/tree/main/')) return misterCollection(entry, view);
     const path = decodeURIComponent(new URL(entry.source).pathname.split('/main/')[1]);
     const file = path.split('/').pop();
     const [text, defs] = await Promise.all([

@@ -9,7 +9,7 @@
   <link rel="icon" href="assets/bazset-pocket-logo.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="theme.css">
-  <link rel="stylesheet" href="workshop.css">
+  <link rel="stylesheet" href="workshop.css?v=2">
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -52,18 +52,6 @@
           <g fill="#182219" stroke="#91a38a"><circle cx="151" cy="32" r="5"/><circle cx="163" cy="24" r="5"/></g>
         </g>
       </symbol>
-      <symbol id="chromatic" viewBox="0 0 240 140">
-        <g transform="translate(84 6) rotate(12 36 63)">
-          <rect x="3" y="4" width="72" height="122" rx="10" fill="#65726a" stroke="#a6b2a8"/>
-          <rect width="72" height="122" rx="10" fill="#a2afa4" fill-opacity=".65" stroke="#d4e0d4"/>
-          <rect x="7" y="9" width="58" height="62" rx="4" fill="#1c2524" stroke="#c2cdc4"/>
-          <rect x="13" y="15" width="46" height="49" rx="2" fill="#262741"/>
-          <path d="M17 54l10-16 9 8 12-20 8 14" fill="none" stroke="#a4a1ff" stroke-width="2"/>
-          <path d="M17 81h6v5h5v6h-5v5h-6v-5h-5v-6h5z" fill="#39423d" stroke="#d0d6cc"/>
-          <g fill="#444b48" stroke="#d1d6cf"><circle cx="50" cy="86" r="4"/><circle cx="59" cy="93" r="4"/></g>
-          <path d="M13 108h15m14 2 10-4m-8 10 10-4" stroke="#d0d7ca" stroke-width="2"/>
-        </g>
-      </symbol>
       <symbol id="gamebub" viewBox="0 0 240 140">
         <g transform="translate(25 34) rotate(-8 95 36)">
           <rect x="2" y="4" width="188" height="76" rx="17" fill="#647167" stroke="#bac8ba"/>
@@ -81,7 +69,7 @@
   <header class="topbar">
     <div class="nav wrap">
       <a class="brand" href="#home" aria-label="BAZSET home"><img src="assets/bazset-pocket-logo.png" alt="" width="54" height="54"><span>BAZSET<span class="subbrand">PROJECT HUB</span></span></a>
-      <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="workshop.html">Workshop</a><a href="#about">About</a><a class="nav-link" href="https://github.com/bazset">GitHub <span aria-hidden="true">↗</span></a></nav>
+      <nav aria-label="Main navigation"><a href="workshop.html">Core Workshop</a><a href="#projects">Platforms</a><a href="https://www.patreon.com/cw/bazset">Patreon</a><a href="#about">About</a><a class="nav-link" href="https://github.com/bazset">GitHub <span aria-hidden="true">↗</span></a></nav>
     </div>
   </header>
   <main id="home">
@@ -91,37 +79,62 @@
         <p class="eyebrow"><span class="light"></span> BAZSET PROJECT HUB</p>
         <h1 id="hero-title">FPGA<br>projects.<br><span>One home.</span></h1>
         <p class="hero-copy">Arcade cores, handheld projects and everything BAZSET builds.</p>
-        <a class="primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+        <div class="hero-actions"><a class="primary" href="workshop.html">Open Core Workshop <span aria-hidden="true">→</span></a><a class="outline" href="https://www.patreon.com/cw/bazset">Support on Patreon <span aria-hidden="true">↗</span></a></div>
       </div>
       <span class="hero-index" aria-hidden="true">BAZSET / 01</span>
     </section>
+    <section class="home-workshop wrap" aria-labelledby="workshop-title">
+      <div class="home-workshop-head">
+        <div><p class="eyebrow">ALL BAZSET CORES</p><h2 id="workshop-title">Core Workshop</h2><p>Every BAZSET core for Analogue Pocket and MiSTer FPGA, with guides, controls and downloads.</p></div>
+        <a class="primary" href="workshop.html">Browse all cores <span aria-hidden="true">→</span></a>
+      </div>
+      <div id="latest-cores" class="latest" hidden></div>
+    </section>
+    <section class="support wrap" aria-labelledby="support-title">
+      <div><h2 id="support-title">Support BAZSET on Patreon</h2><p>If you enjoy these cores, please support me on Patreon. It helps me keep making new ones.</p></div>
+      <a class="primary" href="https://www.patreon.com/cw/bazset">Support me on Patreon <span aria-hidden="true">↗</span></a>
+    </section>
     <section id="projects" class="projects wrap" aria-labelledby="projects-title">
-      <div class="section-heading"><div><p class="eyebrow muted">PROJECT DIRECTORY</p><h2 id="projects-title">Explore platforms</h2></div><span class="count">04 PLATFORMS</span></div>
+      <div class="section-heading"><div><p class="eyebrow muted">PROJECT DIRECTORY</p><h2 id="projects-title">Explore platforms</h2></div><span class="count">03 PLATFORMS</span></div>
       <div class="grid">
         <article class="card">
-          <div class="illustration"><img src="assets/platform-mister.png" alt="MiSTer FPGA hardware"></div>
+          <div class="illustration"><img src="assets/platform-mister.png?v=2" alt="MiSTer FPGA hardware"></div>
           <div class="card-body"><p class="tag">FPGA · ARCADE</p><h3>MiSTer FPGA</h3><p>BAZSET’s MiSTer cores and downloader.</p><a href="https://github.com/bazset/MiSTer_BAZSET">View on GitHub <span aria-hidden="true">↗</span></a></div>
         </article>
         <article class="card">
-          <div class="illustration"><img src="assets/platform-pocket.png" alt="Analogue Pocket handheld"></div>
+          <div class="illustration"><img src="assets/platform-pocket.png?v=2" alt="Analogue Pocket handheld"></div>
           <div class="card-body"><p class="tag">OPENFPGA · HANDHELD</p><h3>Analogue Pocket</h3><p>Explore the BAZSET OpenFPGA arcade core collection.</p><a href="https://bazset.github.io/OpenFPGA_BAZSET/">Visit Pocket site <span aria-hidden="true">↗</span></a></div>
         </article>
         <article class="card">
-          <div class="illustration"><img src="assets/platform-chromatic.png" alt="Chromatic handheld"></div>
-          <div class="card-body"><p class="tag">HANDHELD</p><h3>Chromatic</h3><p>Discover the ModRetro Chromatic handheld platform.</p><a href="https://modretro.com/">Explore ModRetro <span aria-hidden="true">↗</span></a></div>
-        </article>
-        <article class="card">
-          <div class="illustration"><img src="assets/platform-gamebub.png" alt="Game Bub handheld"></div>
-          <div class="card-body"><p class="tag">OPEN SOURCE · FPGA</p><h3>Game Bub</h3><p>Explore the open-source FPGA handheld project.</p><a href="https://github.com/elipsitz/gamebub">View Game Bub <span aria-hidden="true">↗</span></a></div>
+          <div class="illustration"><img src="assets/platform-gamebub.png?v=2" alt="Game Bub handheld"></div>
+          <div class="card-body"><p class="tag">OPEN SOURCE · FPGA</p><h3>Game Bub</h3><p>BAZSET cores for the Game Bub handheld.</p><span class="soon">Coming soon</span></div>
         </article>
       </div>
     </section>
-    <section class="workshop-teaser wrap" aria-label="Core Workshop"><div><p class="eyebrow">BAZSET JOURNAL</p><h2>Core Workshop</h2><p>See recent releases, project updates and development notes.</p></div><a class="primary" href="workshop.html">Visit Workshop →</a></section>
     <section id="about" class="about wrap" aria-labelledby="about-title">
       <div class="about-copy"><p class="eyebrow muted">ABOUT BAZSET</p><h2 id="about-title">Built around retro hardware.</h2><p>One place to find BAZSET projects, FPGA work and handheld links.</p><a class="outline" href="https://www.patreon.com/cw/bazset">Support on Patreon <span aria-hidden="true">↗</span></a></div>
       <img class="workbench" src="assets/bazset-workbench.png" alt="BAZSET goblin working on an FPGA board at the arcade workbench" loading="lazy">
     </section>
   </main>
   <footer class="wrap"><span>BAZSET</span><div><a href="https://github.com/bazset">GitHub</a><a href="https://www.patreon.com/cw/bazset">Patreon</a><a href="#home">Back to top ↑</a></div></footer>
+  <script>
+    // Show the newest releases, read from the Workshop page so this never needs editing.
+    fetch('workshop.html').then(r => r.ok ? r.text() : Promise.reject(r.status)).then(text => {
+      const page = new DOMParser().parseFromString(text, 'text/html');
+      const box = document.querySelector('#latest-cores');
+      for (const card of [...page.querySelectorAll('.gallery-card[data-platform="pocket"][data-type="released"]')].slice(0, 4)) {
+        const link = document.createElement('a');
+        link.href = 'workshop.html#/pocket/' + card.querySelector('.gallery-body > a').getAttribute('href').split('#')[1];
+        const art = document.createElement('img');
+        art.src = card.querySelector('.gallery-art img').getAttribute('src');
+        art.alt = '';
+        const name = document.createElement('span');
+        name.textContent = card.dataset.name;
+        link.append(art, name);
+        box.append(link);
+      }
+      box.hidden = !box.children.length;
+    }).catch(() => {});
+  </script>
 </body>
 </html>

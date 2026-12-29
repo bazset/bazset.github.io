@@ -38,8 +38,28 @@ if tree.get('truncated'):
     raise ValueError('MiSTer tree is incomplete')
 paths = sorted((item['path'] for item in tree['tree'] if item['type'] == 'blob'
                 and item['path'].startswith('_Arcade/_BAZSET/') and item['path'].lower().endswith('.mra')), key=str.lower)
+# Multicores get one card. Their sub games never get cards of their own.
+MULTICORES = {
+    '_Arcade/_BAZSET/_EXPRO02/': dict(
+        name='EXPRO-02 Arcade Collection',
+        desc="Gals Panic, Fantasia, Fantasy '95, Gals Hustler, Hot Night, Miss World, New Fantasia, Pocket Gals V.I.P, Super Model, Zip & Zap and more in one MiSTer multicore. {total} game and revision sets."),
+}
 cards = []
+grouped = set()
 for path in paths:
+    folder = next((f for f in MULTICORES if path.startswith(f)), None)
+    if folder:
+        if folder not in grouped:
+            grouped.add(folder)
+            core = MULTICORES[folder]
+            total = sum(p.startswith(folder) for p in paths)
+            url = 'https://github.com/bazset/MiSTer_BAZSET/tree/main/' + quote(folder.rstrip('/'))
+            cards.append(f'<article class="gallery-card" data-platform="mister" data-type="released" data-name="{html.escape(core["name"], quote=True)}">'
+                         f'<div class="gallery-art"><img src="assets/mister-placeholder.svg" alt="" loading="lazy"></div>'
+                         f'<div class="gallery-body"><p class="tag">MiSTer FPGA · Multicore</p>'
+                         f'<h3>{html.escape(core["name"])}</h3><p>{html.escape(core["desc"].format(total=total))}</p>'
+                         f'<a href="{html.escape(url)}">View MRAs on GitHub ↗</a></div></article>')
+        continue
     name = Path(path).stem
     base = re.sub(r'(\s*\([^()]*\))+$', '', name)
     image = marquees.get(name, {}).get('file', 'assets/mister-placeholder.svg')
@@ -53,7 +73,7 @@ source, count = re.subn(r'<!-- MISTER START -->.*?<!-- MISTER END -->',
 if count != 1:
     raise ValueError('MiSTer gallery markers missing')
 page.write_text(source, encoding='utf-8')
-print(f'Added {len(cards)} public MiSTer game definitions.')
+print(f'Added {len(cards)} MiSTer cards.')
 
 subprocess.run([sys.executable, str(ROOT / 'tools' / 'apply-patreon-dates.py')], check=True)
 subprocess.run([sys.executable, str(ROOT / 'tools' / 'apply-mister-art.py')], check=True)

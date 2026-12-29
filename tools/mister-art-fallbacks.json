@@ -1,9 +1,105 @@
 {
   "matches": {
-    "1000 Miglia - Great 1000 Miles Rally": {
-      "file": "assets/workshop-marquees/1000migliagreat1000milesrally.webp",
+    "Diver Boy": {
+      "file": "assets/workshop-art/diver_boy.jpg",
+      "kind": "pocket",
+      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/diver_boy.jpg"
+    },
+    "Toki (World)": {
+      "file": "assets/workshop-marquees/tokiworld.webp",
       "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/marquees/gtmr.png"
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Toki%20%28World%20set%201%29.png"
+    },
+    "Mug Smashers": {
+      "file": "assets/workshop-art/mug_smashers.jpg",
+      "kind": "pocket",
+      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/mug_smashers.jpg"
+    },
+    "Pack'n Bang Bang": {
+      "file": "assets/workshop-art/pack_n_bang_bang.png",
+      "kind": "pocket",
+      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/pack_n_bang_bang.png"
+    },
+    "Locked n Loaded (US)": {
+      "file": "assets/workshop-art/locked_n_loaded.png",
+      "kind": "pocket",
+      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/locked_n_loaded.png"
+    },
+    "Dragon Gun (US)": {
+      "file": "assets/workshop-marquees/dragongunus.webp",
+      "kind": "marquee",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Dragon%20Gun%20%28US%29.png"
+    },
+    "Gals Panic II (English)": {
+      "file": "assets/workshop-art/gals_panic_ii.jpg",
+      "kind": "pocket",
+      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/gals_panic_ii.jpg"
+    },
+    "Gals Panic II - Quiz Version": {
+      "file": "assets/workshop-art/gals_panic_ii.jpg",
+      "kind": "pocket",
+      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/gals_panic_ii.jpg"
+    },
+    "Gals Panic II - Special Edition": {
+      "file": "assets/workshop-art/gals_panic_ii.jpg",
+      "kind": "pocket",
+      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/gals_panic_ii.jpg"
+    },
+    "Space Gun (World)": {
+      "file": "assets/workshop-art/space_gun.jpg",
+      "kind": "pocket",
+      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/space_gun.jpg"
+    },
+    "Operation Thunderbolt (World)": {
+      "file": "assets/workshop-marquees/operationthunderboltworld.webp",
+      "kind": "marquee",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Operation%20Thunderbolt%20%28World%29.png"
+    },
+    "Double Axle (US)": {
+      "file": "assets/workshop-marquees/doubleaxleus.webp",
+      "kind": "marquee",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Double%20Axle%20%28US%29.png"
+    },
+    "TX-1": {
+      "file": "assets/workshop-marquees/searched-tx1.webp",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2016-thumbnail-sources/master/marquees/tx1.png",
+      "note": "Libretro MAME marquee, visually checked",
+      "kind": "searched"
+    },
+    "Bomb Jack": {
+      "file": "assets/workshop-marquees/bombjack.webp",
+      "kind": "marquee",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Bomb%20Jack%20%28set%201%29.png"
+    },
+    "Commando": {
+      "file": "assets/workshop-marquees/commando.webp",
+      "kind": "marquee",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Commando%20%28Sega%29.png"
+    },
+    "Time Pilot '84": {
+      "file": "assets/workshop-marquees/timepilot84.webp",
+      "kind": "marquee",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Time%20Pilot%20%2784%20%28set%201%29.png"
+    },
+    "Donkey Kong": {
+      "file": "assets/workshop-marquees/donkeykong.webp",
+      "kind": "marquee",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Donkey%20Kong%20%28US%20set%201%29.png"
+    },
+    "Donkey Kong 3": {
+      "file": "assets/workshop-marquees/donkeykong3.webp",
+      "kind": "marquee",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Donkey%20Kong%203%20%28US%29.png"
+    },
+    "Donkey Kong Junior": {
+      "file": "assets/workshop-marquees/donkeykongjunior.webp",
+      "kind": "marquee",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Donkey%20Kong%20Junior%20%28US%29.png"
+    },
+    "The Berlin Wall (World)": {
+      "file": "assets/workshop-art/the_berlin_wall.png",
+      "kind": "pocket",
+      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/the_berlin_wall.png"
     },
     "Cosmos (CVS)": {
       "file": "assets/workshop-marquees/cosmoscvs.webp",
@@ -30,195 +126,70 @@
       "kind": "marquee",
       "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/marquees/radarzon.png"
     },
+    "Scion": {
+      "file": "assets/workshop-marquees/scion.webp",
+      "kind": "marquee",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Scion%20%28Cinematronics%29.png"
+    },
     "Superbike (CVS)": {
       "file": "assets/workshop-marquees/superbikecvs.webp",
       "kind": "marquee",
       "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/marquees/superbik.png"
     },
-    "Fantasia (940307 PCB)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Fantasia (940429 PCB, set 1)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Fantasia (940429 PCB, set 2)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Fantasia (940803 PCB)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Fantasia II (1998)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Fantasia II (Explicit)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Fantasia II (Less Explicit)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Fantasy '95": {
-      "file": "assets/workshop-marquees/fantasy95.webp",
+    "Wiz": {
+      "file": "assets/workshop-marquees/wiz.webp",
       "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Fantasy%20%2795.png"
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Wiz.png"
     },
-    "Gals Hustler (set 1)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Gals Hustler (set 2)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Gals Panic (Export, EXPRO-02 PCB)": {
-      "file": "assets/workshop-marquees/galspanicexportexpro02pcb.webp",
+    "Chack'n Pop": {
+      "file": "assets/workshop-marquees/chacknpop.webp",
       "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Gals%20Panic%20%28set%201%29.png"
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Chack%27n%20Pop.png"
     },
-    "Gals Panic (Japan, EXPRO-02 PCB)": {
-      "file": "assets/workshop-marquees/galspanicjapanexpro02pcb.webp",
+    "Knuckle Joe (set 1)": {
+      "file": "assets/workshop-marquees/knucklejoeset1.webp",
       "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Gals%20Panic%20%28set%201%29.png"
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Knuckle%20Joe%20%28set%201%29.png"
     },
-    "Gals Panic (Korea, EXPRO-02 PCB)": {
-      "file": "assets/workshop-marquees/galspanickoreaexpro02pcb.webp",
+    "Tee'd Off (World)": {
+      "file": "assets/workshop-marquees/teedoffworld.webp",
       "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Gals%20Panic%20%28set%201%29.png"
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Tee%27d%20Off%20%28Japan%29.png"
     },
-    "Gals Panic (Taiwan, EXPRO-02 PCB)": {
-      "file": "assets/workshop-marquees/galspanictaiwanexpro02pcb.webp",
+    "Diamond Run": {
+      "file": "assets/workshop-art/diamond_run.webp",
+      "kind": "pocket",
+      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/diamond_run.webp"
+    },
+    "Mille Miglia 2": {
+      "file": "assets/workshop-art/great_1000_miles_rally_2.jpg",
+      "kind": "pocket",
+      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/great_1000_miles_rally_2.jpg"
+    },
+    "Bouncing Balls (Comad, 1991)": {
+      "file": "assets/workshop-marquees/comad-expro02.webp",
+      "kind": "comad",
+      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
+    },
+    "1000 Miglia - Great 1000 Miles Rally": {
+      "file": "assets/workshop-marquees/1000migliagreat1000milesrally.webp",
       "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Gals%20Panic%20%28set%201%29.png"
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/marquees/gtmr.png"
     },
-    "Gals Panic (US, EXPRO-02 PCB)": {
-      "file": "assets/workshop-marquees/galspanicusexpro02pcb.webp",
+    "Pushman (American Sammy license)": {
+      "file": "assets/workshop-marquees/pushmanamericansammylicense.webp",
       "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Gals%20Panic%20%28set%201%29.png"
-    },
-    "Hot Night": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Miss Mister World '96 (Nude)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Miss World '96 (Nude) (C-3000A PCB, set 1)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Miss World '96 (Nude) (C-3000A PCB, set 2)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Miss World '96 (Nude) (C-3000A PCB, set 3)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Miss World '96 (Nude) (C-3000B PCB)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Miss World 2002 (Daigom license)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Miss World 2002": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "New Fantasia (1994 copyright)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "New Fantasia (1995 copyright)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Pocket Gals V.I.P (set 1)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Pocket Gals V.I.P (set 2)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Super Miss World": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Super Model II": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Super Model": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "WOW New Fantasia (Explicit)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "WOW New Fantasia": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Zip & Zap (Explicit)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Zip & Zap (Less Explicit)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Pushman.png"
     },
     "Aqua Jack (World)": {
       "file": "assets/workshop-marquees/aquajackworld.webp",
       "kind": "marquee",
       "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Aqua%20Jack%20%28World%29.png"
     },
-    "Asuka & Asuka (World)": {
-      "file": "assets/workshop-art/asuka_and_asuka.jpg",
-      "kind": "pocket",
-      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/asuka_and_asuka.jpg"
-    },
-    "B.Rap Boys (World)": {
-      "file": "assets/workshop-marquees/brapboysworld.webp",
+    "Turtle Ship (North America)": {
+      "file": "assets/workshop-marquees/turtleshipnorthamerica.webp",
       "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/B.Rap%20Boys%20%28World%29.png"
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Turtle%20Ship.png"
     },
     "Birdie Try (Japan, revision 2, revision 1 MCU)": {
       "file": "assets/workshop-marquees/searched-birdtry.webp",
@@ -226,172 +197,40 @@
       "note": "LaunchBox game marquee, visually checked",
       "kind": "searched"
     },
-    "Blood Warrior": {
-      "file": "assets/workshop-marquees/bloodwarrior.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Blood%20Warrior.png"
-    },
-    "Bomb Jack": {
-      "file": "assets/workshop-marquees/bombjack.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Bomb%20Jack%20%28set%201%29.png"
-    },
-    "Bonk's Adventure (World)": {
-      "file": "assets/workshop-art/bonks_adventure.jpg",
-      "kind": "pocket",
-      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/bonks_adventure.jpg"
-    },
-    "Bonze Adventure (World)": {
-      "file": "assets/workshop-art/bonze_adventure.png",
-      "kind": "pocket",
-      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/bonze_adventure.png"
-    },
-    "Bouncing Balls (Comad, 1991)": {
-      "file": "assets/workshop-marquees/comad-expro02.webp",
-      "kind": "comad",
-      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
-    },
-    "Cadash (World)": {
-      "file": "assets/workshop-marquees/cadashworld.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Cadash%20%28World%29.png"
-    },
-    "Chack'n Pop": {
-      "file": "assets/workshop-marquees/chacknpop.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Chack%27n%20Pop.png"
-    },
-    "Chase HQ (World)": {
-      "file": "assets/workshop-marquees/chasehqworld.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Chase%20H.Q.%20%28World%29.png"
-    },
     "Choplifter (unprotected)": {
       "file": "assets/workshop-marquees/choplifterunprotected.webp",
       "kind": "marquee",
       "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Choplifter%20%28alternate%29.png"
     },
-    "Commando": {
-      "file": "assets/workshop-marquees/commando.webp",
+    "Wonder Boy (World English, 315-5177)": {
+      "file": "assets/workshop-marquees/wonderboyworldenglish3155177.webp",
       "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Commando%20%28Sega%29.png"
-    },
-    "Continental Circus (World)": {
-      "file": "assets/workshop-marquees/continentalcircusworld.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Continental%20Circus%20%28World%29.png"
-    },
-    "Diamond Run": {
-      "file": "assets/workshop-art/diamond_run.webp",
-      "kind": "pocket",
-      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/diamond_run.webp"
-    },
-    "Diver Boy": {
-      "file": "assets/workshop-art/diver_boy.jpg",
-      "kind": "pocket",
-      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/diver_boy.jpg"
-    },
-    "Donkey Kong 3": {
-      "file": "assets/workshop-marquees/donkeykong3.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Donkey%20Kong%203%20%28US%29.png"
-    },
-    "Donkey Kong Junior": {
-      "file": "assets/workshop-marquees/donkeykongjunior.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Donkey%20Kong%20Junior%20%28US%29.png"
-    },
-    "Donkey Kong": {
-      "file": "assets/workshop-marquees/donkeykong.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Donkey%20Kong%20%28US%20set%201%29.png"
-    },
-    "Double Axle (US)": {
-      "file": "assets/workshop-marquees/doubleaxleus.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Double%20Axle%20%28US%29.png"
-    },
-    "Dragon Gun (US)": {
-      "file": "assets/workshop-marquees/dragongunus.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Dragon%20Gun%20%28US%29.png"
-    },
-    "Galmedes (Japan)": {
-      "file": "assets/workshop-marquees/searched-galmedes.webp",
-      "source": "https://images.launchbox-app.com/d0ffbf41-91ec-489b-940d-0b524f654a78.jpg",
-      "note": "LaunchBox game marquee, visually checked",
-      "kind": "searched"
-    },
-    "Gals Panic II (English)": {
-      "file": "assets/workshop-art/gals_panic_ii.jpg",
-      "kind": "pocket",
-      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/gals_panic_ii.jpg"
-    },
-    "Gals Panic II - Quiz Version": {
-      "file": "assets/workshop-art/gals_panic_ii.jpg",
-      "kind": "pocket",
-      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/gals_panic_ii.jpg"
-    },
-    "Gals Panic II - Special Edition": {
-      "file": "assets/workshop-art/gals_panic_ii.jpg",
-      "kind": "pocket",
-      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/gals_panic_ii.jpg"
-    },
-    "Knuckle Joe (set 1)": {
-      "file": "assets/workshop-marquees/knucklejoeset1.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Knuckle%20Joe%20%28set%201%29.png"
-    },
-    "Krull": {
-      "file": "assets/workshop-marquees/krull.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Krull.png"
-    },
-    "Locked n Loaded (US)": {
-      "file": "assets/workshop-art/locked_n_loaded.png",
-      "kind": "pocket",
-      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/locked_n_loaded.png"
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Wonder%20Boy%20%28not%20encrypted%29.png"
     },
     "Meikyu Jima (Japan)": {
       "file": "assets/workshop-art/meikyu_jima.webp",
       "kind": "pocket",
       "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/meikyu_jima.webp"
     },
-    "Mille Miglia 2": {
-      "file": "assets/workshop-art/great_1000_miles_rally_2.jpg",
-      "kind": "pocket",
-      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/great_1000_miles_rally_2.jpg"
-    },
-    "Mug Smashers": {
-      "file": "assets/workshop-art/mug_smashers.jpg",
-      "kind": "pocket",
-      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/mug_smashers.jpg"
-    },
-    "Night Striker (World)": {
-      "file": "assets/workshop-marquees/nightstrikerworld.webp",
+    "Blood Warrior": {
+      "file": "assets/workshop-marquees/bloodwarrior.webp",
       "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Night%20Striker%20%28US%29.png"
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Blood%20Warrior.png"
     },
-    "Operation Thunderbolt (World)": {
-      "file": "assets/workshop-marquees/operationthunderboltworld.webp",
+    "Shogun Warriors (World)": {
+      "file": "assets/workshop-marquees/shogunwarriorsworld.webp",
       "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Operation%20Thunderbolt%20%28World%29.png"
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Shogun%20Warriors.png"
     },
-    "Pack'n Bang Bang": {
-      "file": "assets/workshop-art/pack_n_bang_bang.png",
+    "Bonk's Adventure (World)": {
+      "file": "assets/workshop-art/bonks_adventure.jpg",
       "kind": "pocket",
-      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/pack_n_bang_bang.png"
+      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/bonks_adventure.jpg"
     },
-    "Pushman (American Sammy license)": {
-      "file": "assets/workshop-marquees/pushmanamericansammylicense.webp",
+    "Continental Circus (World)": {
+      "file": "assets/workshop-marquees/continentalcircusworld.webp",
       "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Pushman.png"
-    },
-    "Rainbow Islands (World, rev 2, set 1)": {
-      "file": "assets/workshop-marquees/searched-rbisland.webp",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2016-thumbnail-sources/master/marquees/rbisland.png",
-      "note": "Libretro MAME marquee, visually checked",
-      "kind": "searched"
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Continental%20Circus%20%28World%29.png"
     },
     "Rainbow Islands - Extra Version": {
       "file": "assets/workshop-marquees/searched-rbisland.webp",
@@ -405,54 +244,55 @@
       "note": "Libretro MAME marquee, visually checked",
       "kind": "searched"
     },
-    "Scion": {
-      "file": "assets/workshop-marquees/scion.webp",
+    "B.Rap Boys (World)": {
+      "file": "assets/workshop-marquees/brapboysworld.webp",
       "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Scion%20%28Cinematronics%29.png"
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/B.Rap%20Boys%20%28World%29.png"
     },
-    "Shogun Warriors (World)": {
-      "file": "assets/workshop-marquees/shogunwarriorsworld.webp",
+    "Night Striker (World)": {
+      "file": "assets/workshop-marquees/nightstrikerworld.webp",
       "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Shogun%20Warriors.png"
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Night%20Striker%20%28US%29.png"
     },
-    "Space Gun (World)": {
-      "file": "assets/workshop-art/space_gun.jpg",
-      "kind": "pocket",
-      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/space_gun.jpg"
+    "Cadash (World)": {
+      "file": "assets/workshop-marquees/cadashworld.webp",
+      "kind": "marquee",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Cadash%20%28World%29.png"
+    },
+    "EXPRO-02 Arcade Collection": {
+      "file": "assets/workshop-marquees/comad-expro02.webp",
+      "kind": "comad",
+      "source": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/marquees/expro02-colour.webp"
+    },
+    "Galmedes (Japan)": {
+      "file": "assets/workshop-marquees/searched-galmedes.webp",
+      "source": "https://images.launchbox-app.com/d0ffbf41-91ec-489b-940d-0b524f654a78.jpg",
+      "note": "LaunchBox game marquee, visually checked",
+      "kind": "searched"
     },
     "Superman": {
       "file": "assets/workshop-marquees/superman.webp",
       "kind": "marquee",
       "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Superman.png"
     },
-    "Tee'd Off (World)": {
-      "file": "assets/workshop-marquees/teedoffworld.webp",
+    "Chase HQ (World)": {
+      "file": "assets/workshop-marquees/chasehqworld.webp",
       "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Tee%27d%20Off%20%28Japan%29.png"
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Chase%20H.Q.%20%28World%29.png"
     },
-    "The Berlin Wall (World)": {
-      "file": "assets/workshop-art/the_berlin_wall.png",
+    "Bonze Adventure (World)": {
+      "file": "assets/workshop-art/bonze_adventure.png",
       "kind": "pocket",
-      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/the_berlin_wall.png"
+      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/bonze_adventure.png"
     },
-    "Time Pilot '84": {
-      "file": "assets/workshop-marquees/timepilot84.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Time%20Pilot%20%2784%20%28set%201%29.png"
+    "Asuka & Asuka (World)": {
+      "file": "assets/workshop-art/asuka_and_asuka.jpg",
+      "kind": "pocket",
+      "source": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Pocket_Manager_Public/theme/marquees/asuka_and_asuka.jpg"
     },
-    "Toki (World)": {
-      "file": "assets/workshop-marquees/tokiworld.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Toki%20%28World%20set%201%29.png"
-    },
-    "Turtle Ship (North America)": {
-      "file": "assets/workshop-marquees/turtleshipnorthamerica.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Turtle%20Ship.png"
-    },
-    "TX-1": {
-      "file": "assets/workshop-marquees/searched-tx1.webp",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2016-thumbnail-sources/master/marquees/tx1.png",
+    "Rainbow Islands (World, rev 2, set 1)": {
+      "file": "assets/workshop-marquees/searched-rbisland.webp",
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2016-thumbnail-sources/master/marquees/rbisland.png",
       "note": "Libretro MAME marquee, visually checked",
       "kind": "searched"
     },
@@ -462,18 +302,18 @@
       "note": "Libretro MAME marquee, visually checked",
       "kind": "searched"
     },
-    "Wiz": {
-      "file": "assets/workshop-marquees/wiz.webp",
+    "Krull": {
+      "file": "assets/workshop-marquees/krull.webp",
       "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Wiz.png"
-    },
-    "Wonder Boy (World English, 315-5177)": {
-      "file": "assets/workshop-marquees/wonderboyworldenglish3155177.webp",
-      "kind": "marquee",
-      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Wonder%20Boy%20%28not%20encrypted%29.png"
+      "source": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-plus-thumbnail-sources/master/Named_Boxarts-MARQUEES/Krull.png"
     }
   },
   "missing": [
+    "Enforce (World)",
+    "Power Wheels (Japan)",
+    "Buggy Boy Junior",
+    "Round Up 5 - Super Delta Force",
+    "Mustache Boy (Japan)",
     "Digger (CVS)",
     "Gold Bug (CVS)",
     "Heart Attack (CVS)",
@@ -482,29 +322,24 @@
     "Logger (CVS)",
     "Raiders (CVS)",
     "Space Fortress (CVS)",
+    "Stinger",
     "Video Eight Ball (CVS)",
     "Wall Street (CVS)",
-    "Agress - Missile Daisenryaku (Japan)",
-    "B.Rap Boys Special (World, newer)",
     "Buccaneers (set 1)",
-    "Buggy Boy Junior",
-    "Enforce (World)",
-    "Gigandes (World)",
-    "Juezhan Tianhuang",
     "Kung-Fu Taikun",
-    "Maze of Flott (Japan)",
-    "Mustache Boy (Japan)",
-    "Ordyne (Japan, English Version)",
+    "B.Rap Boys Special (World, newer)",
+    "Agress - Missile Daisenryaku (Japan)",
     "Plump Pop (Japan)",
-    "Power Wheels (Japan)",
-    "Reaktor",
-    "Round Up 5 - Super Delta Force",
     "Sauro (Tecfri 1987)",
-    "Stinger",
     "The Masters of Kin",
-    "Twin Hawk (US)",
-    "U.N. Defense Force - Earth Joker (US-Japan, set 1)",
+    "Reaktor",
     "UFO Senshi Yohko Chan (B13 EXPERIMENTAL)",
-    "Wonder Boy in Monster Land (English VC Decrypted)"
+    "Wonder Boy in Monster Land (English VC Decrypted)",
+    "Juezhan Tianhuang",
+    "Twin Hawk (US)",
+    "Maze of Flott (Japan)",
+    "Ordyne (Japan, English Version)",
+    "U.N. Defense Force - Earth Joker (US-Japan, set 1)",
+    "Gigandes (World)"
   ]
 }

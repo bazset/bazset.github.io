@@ -65,7 +65,7 @@ def main():
         if name in primary and key(name) != key('Space Gun'):
             manifest[name] = dict(file=primary[name]['file'], kind='marquee', source=primary[name]['source'])
             continue
-        if cores.get(name, '').upper().startswith('EXPRO02') or 'comad' in name.lower():
+        if cores.get(name, '').upper().startswith('EXPRO02') or 'comad' in name.lower() or name == 'EXPRO-02 Arcade Collection':
             manifest[name] = dict(file=COMAD_FILE, kind='comad', source=COMAD_URL)
             continue
         k = key(name)
