@@ -494,18 +494,12 @@
   }
 
   // Released Pocket cores can all be installed with BAZSET Pocket Manager.
-  const easyInstall = entry => el('section', { class: 'pm-panel', 'aria-labelledby': 'pm-title' },
-    el('div', {},
-      el('p', { class: 'eyebrow' }, 'THE EASY WAY'),
-      el('h2', { id: 'pm-title' }, 'Install it with Pocket Manager'),
-      el('p', {}, `The free BAZSET Pocket Manager for Windows puts ${entry.name} on your Pocket's SD card for you. It also converts your own game files and updates your BAZSET cores when new versions come out.`),
-      el('ol', {},
-        el('li', {}, 'Download Pocket Manager, extract it and run it on your PC.'),
-        el('li', {}, 'Choose your Pocket SD card and the folder with your own MAME ROM ZIPs.'),
-        el('li', {}, `Select ${entry.name} and click `, el('strong', {}, 'Install / update selected'), '.')),
-      el('div', { class: 'cv-actions' }, button(MANAGER, 'Get Pocket Manager (free) ↗', 'primary'), button(MANAGER_GUIDE, 'How it works · Patreon ↗')),
-      el('p', { class: 'cv-note' }, 'Game ROMs are not included. Back up your SD card first. Prefer to do it by hand? Use the core download above and the setup guide below.')),
-    el('img', { src: 'assets/pocket-manager.webp', width: '1210', height: '790', loading: 'lazy', alt: 'Pocket Manager showing the BAZSET arcade collection and the Install / update selected button' }));
+  const easyInstall = entry => el('section', { class: 'pm-slim', 'aria-labelledby': 'pm-title' },
+    el('p', {},
+      el('strong', { id: 'pm-title' }, 'Easy install: '),
+      `BAZSET Pocket Manager (free, Windows) puts ${entry.name} on your SD card and converts your own game files. `,
+      el('a', { href: MANAGER, target: '_blank', rel: 'noopener' }, 'Get it free'), ' \u00b7 ',
+      el('a', { href: MANAGER_GUIDE, target: '_blank', rel: 'noopener' }, 'How it works (Patreon)')));
 
   async function open(entry) {
     const mine = ++ticket;
