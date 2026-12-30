@@ -114,3 +114,5 @@
 @media(max-width:800px){.pm-panel{grid-template-columns:minmax(0,1fr)}}
 .cv-easy{order:-1}
 #pm-title{scroll-margin-top:60px}
+.pm-slim{margin-top:20px;padding:10px 16px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:14px;line-height:1.5;color:var(--muted)}
+.pm-slim p{margin:0}.pm-slim a{color:var(--gold);text-decoration:underline;white-space:nowrap}
