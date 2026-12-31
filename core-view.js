@@ -54,7 +54,7 @@
     const title = card.querySelector('h3');
     if (!link || !title) continue;
     const pocket = card.dataset.platform === 'pocket';
-    const id = pocket ? link.hash.slice(1) : slug(decodeURIComponent(link.pathname.split('/').pop()).replace(/\.mra$/i, ''));
+    const id = pocket ? link.hash.slice(1) : card.dataset.rbf ? slug(card.dataset.name) : slug(decodeURIComponent(link.pathname.split('/').pop()).replace(/\.mra$/i, ''));
     const route = `#/${card.dataset.platform}/${id}`;
     entries.set(route, {
       id, route, card, pocket, source: link.href,
@@ -381,7 +381,7 @@
   // A multicore card links to a folder of MRAs instead of a single one.
   async function misterCollection(entry, view) {
     const folder = decodeURIComponent(new URL(entry.source).pathname.split('/tree/main/')[1]) + '/';
-    const games = (await grab('tools/mister-game-definitions.json', 'json')).entries.filter(d => d.path.startsWith(folder));
+    const games = (await grab('tools/mister-game-definitions.json', 'json')).entries.filter(d => d.path.startsWith(folder) && (!entry.card.dataset.rbf || d.rbf === entry.card.dataset.rbf));
     if (!games.length) throw new Error('No games listed for ' + folder);
     const { twin } = pocketTwin(entry);
     const rbf = games[0].rbf;

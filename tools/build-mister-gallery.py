@@ -44,9 +44,28 @@ MULTICORES = {
         name='EXPRO-02 Arcade Collection',
         desc="Gals Panic, Fantasia, Fantasy '95, Gals Hustler, Hot Night, Miss World, New Fantasia, Pocket Gals V.I.P, Super Model, Zip & Zap and more in one MiSTer multicore. {total} game and revision sets."),
 }
+# Multicores whose MRAs sit beside the single games, matched by MRA file name.
+FLAT_MULTICORES = {
+    'Arcade-nihon': dict(
+        name='Nihon System Arcade Collection',
+        games=('Counter Run (bootleg set 1)', 'Free Kick', 'Gigas', 'Gigas Mark II', 'Perfect Billiard'),
+        desc='Counter Run, Free Kick, Gigas, Gigas Mark II and Perfect Billiard: Nihon System brick-breaking, action and billiards games in one MiSTer multicore.'),
+}
 cards = []
 grouped = set()
 for path in paths:
+    rbf = next((r for r, c in FLAT_MULTICORES.items() if Path(path).stem in c['games']), None)
+    if rbf:
+        if rbf not in grouped:
+            grouped.add(rbf)
+            core = FLAT_MULTICORES[rbf]
+            url = 'https://github.com/bazset/MiSTer_BAZSET/tree/main/_Arcade/_BAZSET'
+            cards.append(f'<article class="gallery-card" data-platform="mister" data-type="released" data-name="{html.escape(core["name"], quote=True)}" data-rbf="{rbf}">'
+                         f'<div class="gallery-art"><img src="assets/mister-placeholder.svg" alt="" loading="lazy"></div>'
+                         f'<div class="gallery-body"><p class="tag">MiSTer FPGA · Multicore</p>'
+                         f'<h3>{html.escape(core["name"])}</h3><p>{html.escape(core["desc"])}</p>'
+                         f'<a href="{url}">View MRAs on GitHub ↗</a></div></article>')
+        continue
     folder = next((f for f in MULTICORES if path.startswith(f)), None)
     if folder:
         if folder not in grouped:

@@ -143,6 +143,13 @@
       "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Continental%20Circus%20%28World%29.mra"
     },
     {
+      "name": "Counter Run (bootleg set 1)",
+      "path": "_Arcade/_BAZSET/Counter Run (bootleg set 1).mra",
+      "rbf": "Arcade-nihon",
+      "setname": "countrunb",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/ae68a4e5a6aebc9600d9fdbb30ed2a910d8f94bf/_Arcade/_BAZSET/Counter%20Run%20%28bootleg%20set%201%29.mra"
+    },
+    {
       "name": "Diamond Run",
       "path": "_Arcade/_BAZSET/Diamond Run.mra",
       "rbf": "BAZDIAMRUN",
@@ -199,6 +206,13 @@
       "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Enforce%20%28World%29.mra"
     },
     {
+      "name": "Free Kick",
+      "path": "_Arcade/_BAZSET/Free Kick.mra",
+      "rbf": "Arcade-nihon",
+      "setname": "freekick",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/ae68a4e5a6aebc9600d9fdbb30ed2a910d8f94bf/_Arcade/_BAZSET/Free%20Kick.mra"
+    },
+    {
       "name": "Galmedes (Japan)",
       "path": "_Arcade/_BAZSET/Galmedes (Japan).mra",
       "rbf": "Galmedes_bazset",
@@ -232,6 +246,20 @@
       "rbf": "Gigandes_bazset",
       "setname": "gigandes",
       "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Gigandes%20%28World%29.mra"
+    },
+    {
+      "name": "Gigas Mark II",
+      "path": "_Arcade/_BAZSET/Gigas Mark II.mra",
+      "rbf": "Arcade-nihon",
+      "setname": "gigasm2",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/ae68a4e5a6aebc9600d9fdbb30ed2a910d8f94bf/_Arcade/_BAZSET/Gigas%20Mark%20II.mra"
+    },
+    {
+      "name": "Gigas",
+      "path": "_Arcade/_BAZSET/Gigas.mra",
+      "rbf": "Arcade-nihon",
+      "setname": "gigas",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/ae68a4e5a6aebc9600d9fdbb30ed2a910d8f94bf/_Arcade/_BAZSET/Gigas.mra"
     },
     {
       "name": "Juezhan Tianhuang",
@@ -332,6 +360,13 @@
       "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Pack%27n%20Bang%20Bang.mra"
     },
     {
+      "name": "Perfect Billiard",
+      "path": "_Arcade/_BAZSET/Perfect Billiard.mra",
+      "rbf": "Arcade-nihon",
+      "setname": "pbillrd",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/ae68a4e5a6aebc9600d9fdbb30ed2a910d8f94bf/_Arcade/_BAZSET/Perfect%20Billiard.mra"
+    },
+    {
       "name": "Plump Pop (Japan)",
       "path": "_Arcade/_BAZSET/Plump Pop (Japan).mra",
       "rbf": "PlumpPop_BAZSET_B01",
@@ -393,6 +428,13 @@
       "rbf": "Arcade-Sauro",
       "setname": "sauro",
       "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/65e6c223215f8b0677297d40f85582fb2be5d3d5/_Arcade/_BAZSET/Sauro%20%28Tecfri%201987%29.mra"
+    },
+    {
+      "name": "Schmeiser Robo (Japan)",
+      "path": "_Arcade/_BAZSET/Schmeiser Robo (Japan).mra",
+      "rbf": "Arcade-SchmeiserRobo",
+      "setname": "schmeisr",
+      "source": "https://raw.githubusercontent.com/bazset/MiSTer_BAZSET/ae68a4e5a6aebc9600d9fdbb30ed2a910d8f94bf/_Arcade/_BAZSET/Schmeiser%20Robo%20%28Japan%29.mra"
     },
     {
       "name": "Scion",
