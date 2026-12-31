@@ -49,7 +49,7 @@
   };
 
   // ---------- cards ----------
-  for (const card of document.querySelectorAll('.gallery-card')) {
+  for (const card of document.querySelectorAll('.gallery-card:not([data-platform="gamebub"])')) {
     const link = card.querySelector('.gallery-body > a');
     const title = card.querySelector('h3');
     if (!link || !title) continue;

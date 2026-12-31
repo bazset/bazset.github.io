@@ -31,7 +31,8 @@ def show(iso):
 def card_id(card):
     if 'data-platform="pocket"' in card:
         return re.search(r'OpenFPGA_BAZSET/#([a-z0-9_]+)"', card)[1]
-    return 'mister:' + html.unescape(re.search(r'data-name="([^"]*)"', card)[1])
+    platform = re.search(r'data-platform="([a-z]+)"', card)[1]
+    return platform + ':' + html.unescape(re.search(r'data-name="([^"]*)"', card)[1])
 
 
 def dated(card, entry):
