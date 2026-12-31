@@ -1,5 +1,17 @@
 {
   "matches": {
+    "Nihon System Arcade Collection": {
+      "file": "assets/workshop-marquees/owner-nihon.webp",
+      "source": "Supplied by BAZSET",
+      "note": "Owner artwork",
+      "kind": "searched"
+    },
+    "Schmeiser Robo (Japan)": {
+      "file": "assets/workshop-marquees/owner-schmeiser-robo.webp",
+      "source": "Supplied by BAZSET",
+      "note": "Owner artwork",
+      "kind": "searched"
+    },
     "Diver Boy": {
       "file": "assets/workshop-art/diver_boy.jpg",
       "kind": "pocket",
