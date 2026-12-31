@@ -1,0 +1,118 @@
+{
+ "nihon-system-arcade-collection": [
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/01.webp",
+   "name": "Counter Run: title"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/02.webp",
+   "name": "Counter Run: gameplay"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/03.webp",
+   "name": "Counter Run: on the track"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/04.webp",
+   "name": "Free Kick: title"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/05.webp",
+   "name": "Free Kick: stage 1"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/06.webp",
+   "name": "Free Kick: stage 3"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/07.webp",
+   "name": "Free Kick: stage 2"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/08.webp",
+   "name": "Gigas: title"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/09.webp",
+   "name": "Gigas: lava stage"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/10.webp",
+   "name": "Gigas: moon stage"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/11.webp",
+   "name": "Gigas: jungle stage"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/12.webp",
+   "name": "Gigas Mark II: title"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/13.webp",
+   "name": "Gigas Mark II: gameplay 1"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/14.webp",
+   "name": "Gigas Mark II: gameplay 2"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/15.webp",
+   "name": "Gigas Mark II: gameplay 3"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/16.webp",
+   "name": "Perfect Billiard: title"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/17.webp",
+   "name": "Perfect Billiard: the break"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/18.webp",
+   "name": "Perfect Billiard: racked balls"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/19.webp",
+   "name": "Perfect Billiard: gameplay"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/20.webp",
+   "name": "Counter Run: arcade flyer"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/21.webp",
+   "name": "Free Kick: arcade flyer"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/22.webp",
+   "name": "Free Kick: second flyer"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/23.webp",
+   "name": "Perfect Billiard: arcade flyer"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/24.webp",
+   "name": "Free Kick: marquee"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/25.webp",
+   "name": "Gigas: marquee"
+  },
+  {
+   "src": "assets/shots/nihon-system-arcade-collection/26.webp",
+   "name": "Perfect Billiard: marquee"
+  }
+ ],
+ "schmeiser-robo-japan": [
+  {
+   "src": "assets/shots/schmeiser-robo-japan/01.webp",
+   "name": "Schmeiser Robo: title"
+  },
+  {
+   "src": "assets/shots/schmeiser-robo-japan/02.webp",
+   "name": "Schmeiser Robo: battle"
+  }
+ ]
+}

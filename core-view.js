@@ -333,6 +333,14 @@
   }
 
   // ---------- MiSTer ----------
+  // Extra pictures for MiSTer pages, listed by page id in assets/shots/shots.json.
+  async function ownShots(entry) {
+    const list = (await grab('assets/shots/shots.json', 'json').catch(() => ({})))[entry.id];
+    return list?.length ? panel('shots', 'Screenshots',
+      el('p', { class: 'cv-note' }, 'Original arcade screenshots and artwork from the libretro thumbnail collection.'),
+      ...gallery(list.map(s => ({ ...s, link: '' })))) : null;
+  }
+
   // MiSTer games with a single-game Pocket guide under a different name, then games inside a Pocket multicore.
   const SAME = { chasehq: 'chase_hq', asukaandasuka: 'asuka_and_asuka', millemiglia2: 'great_1000_miles_rally_2', galspaniciiquizversion: 'gals_panic_ii', galspaniciispecialedition: 'gals_panic_ii', brapboysspecial: 'b_rap_boys' };
   const WITHIN = [[/_EXPRO02(\/|$)/, 'fantasia'], [/Agress/, 'technos68k'], [/Buccaneers/, 'iremm75'], [/Wonder Boy|Choplifter|Yohko/, 'sega_system_1_2'], [/Galmedes|Earth Joker|Maze of Flott/, 'asuka_and_asuka']];
@@ -387,7 +395,9 @@
     const rbf = games[0].rbf;
     view.facts.append(fact('Core', rbf), fact('Includes', `${games.length} sets`));
     view.actions.prepend(button(entry.source, 'Get the MRAs ↗', 'primary'), button(`${MISTER}/tree/main/_Arcade/cores`, 'Core files (RBF) ↗'));
+    const shots = await ownShots(entry);
     return [
+      shots,
       panel('about', 'About', el('p', {}, entry.desc), twin && el('p', {}, 'This multicore is also on Analogue Pocket: ', el('a', { href: twin.route }, twin.name + ' →'))),
       panel('games', 'Games', el('ul', {}, games.map(g => el('li', {}, el('a', { href: `${MISTER}/blob/main/${g.path.split('/').map(encodeURIComponent).join('/')}`, target: '_blank', rel: 'noopener' }, g.name))))),
       panel('setup', 'Setup', el('ol', {},
@@ -395,7 +405,7 @@
         el('li', {}, 'Put the core file ', el('code', {}, rbf + '.rbf'), ' in ', el('code', {}, '_Arcade/cores'), '. The file name may end with a date.'),
         el('li', {}, 'Put your own ROM sets in ', el('code', {}, 'games/mame'), '.')),
         el('p', { class: 'cv-note' }, 'No game ROMs are provided. ', el('a', { href: INSTALL, target: '_blank', rel: 'noopener' }, 'Full install guides on Patreon ↗')))
-    ];
+    ].filter(Boolean);
   }
 
   async function misterPage(entry, view) {
@@ -463,6 +473,8 @@
         }
       } catch { /* the MiSTer details above still stand on their own */ }
     }
+    const shots = await ownShots(entry);
+    if (shots) panels.unshift(shots);
     if (about.length) panels.unshift(panel('about', 'About', ...about));
     return panels;
   }
